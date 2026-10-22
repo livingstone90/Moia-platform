@@ -1,0 +1,16 @@
+[
+  {"id": "v1", "bmu": "vipingo",
+   "transcript_sw": "Mashua Baraka, wavuvi watatu, tafi kilo nne na nusu, bei shilingi mia tatu kwa kilo, Vipingo.",
+   "translation_en": "Boat Baraka, three fishers, 4.5 kg of rabbitfish (tafi), KES 300 per kg, Vipingo.",
+   "expected": [{"landing_site": "Vipingo", "vessel": "Baraka", "crew": 3, "gear": null, "species_local": "tafi", "weight_kg": 4.5, "price_kes_per_kg": 300}]},
+  {"id": "v2", "bmu": "kuruwitu",
+   "transcript_sw": "Leo Kuruwitu, boti Neema, watu wawili, tumevua kwa mshipi. Changu kilo kumi na mbili, bei mia tatu sitini kwa kilo.",
+   "translation_en": "Today at Kuruwitu, boat Neema, two people, fished with handline. Emperor (changu) 12 kg, KES 360 per kg.",
+   "expected": [{"landing_site": "Kuruwitu", "vessel": "Neema", "crew": 2, "gear": "handline", "species_local": "changu", "weight_kg": 12, "price_kes_per_kg": 360}]},
+  {"id": "v3", "bmu": "takaungu",
+   "transcript_sw": "Takaungu, mashua Upendo, wavuvi wanne, nyavu. Pweza kilo saba bei mia nne. Pono kilo tano, bei mia mbili hamsini.",
+   "translation_en": "Takaungu, boat Upendo, four fishers, gillnet. Octopus 7 kg at KES 400. Parrotfish 5 kg at KES 250.",
+   "expected": [
+     {"landing_site": "Takaungu", "vessel": "Upendo", "crew": 4, "gear": "gillnet", "species_local": "pweza", "weight_kg": 7, "price_kes_per_kg": 400},
+     {"landing_site": "Takaungu", "vessel": "Upendo", "crew": 4, "gear": "gillnet", "species_local": "pono", "weight_kg": 5, "price_kes_per_kg": 250}]}
+]

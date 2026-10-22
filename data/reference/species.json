@@ -1,0 +1,10 @@
+[
+  {"key": "tafi", "english": "Rabbitfish", "scientific": "Siganus spp.", "aliases": ["rabbitfish"], "price_kes_per_kg": [280, 360], "typical_weight_kg": [3, 24]},
+  {"key": "changu", "english": "Emperor", "scientific": "Lethrinus spp.", "aliases": ["emperor", "emperor fish"], "price_kes_per_kg": [330, 420], "typical_weight_kg": [3, 26]},
+  {"key": "pweza", "english": "Octopus", "scientific": "Octopus cyanea", "aliases": ["octopus"], "price_kes_per_kg": [300, 450], "typical_weight_kg": [2, 18]},
+  {"key": "pono", "english": "Parrotfish", "scientific": "Scaridae", "aliases": ["parrotfish", "parrot fish"], "price_kes_per_kg": [220, 300], "typical_weight_kg": [3, 22]},
+  {"key": "kolekole", "english": "Trevally", "scientific": "Caranx spp.", "aliases": ["trevally", "jack"], "price_kes_per_kg": [330, 400], "typical_weight_kg": [3, 28]},
+  {"key": "mkundaji", "english": "Goatfish", "scientific": "Mullidae", "aliases": ["goatfish"], "price_kes_per_kg": [250, 320], "typical_weight_kg": [2, 14]},
+  {"key": "ngisi", "english": "Squid", "scientific": "Loliginidae", "aliases": ["squid"], "price_kes_per_kg": [280, 350], "typical_weight_kg": [2, 14]},
+  {"key": "kamba", "english": "Spiny lobster", "scientific": "Panulirus spp.", "aliases": ["lobster", "spiny lobster"], "price_kes_per_kg": [1400, 2000], "typical_weight_kg": [0.5, 6]}
+]

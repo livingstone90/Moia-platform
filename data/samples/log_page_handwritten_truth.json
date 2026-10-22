@@ -1,0 +1,147 @@
+{
+  "description": "Synthetic handwritten log page, Takaungu BMU, March 2024. Answer key for measuring extraction accuracy.",
+  "image": "log_page_handwritten.png",
+  "rows": [
+    {
+      "row": 1,
+      "date": "14/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Upendo",
+      "crew": 4,
+      "gear": "gillnet",
+      "catch": "Pweza 7",
+      "price": "400"
+    },
+    {
+      "row": 2,
+      "date": "14/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Neema",
+      "crew": 2,
+      "gear": "handline",
+      "catch": "Changu 11.5",
+      "price": "360"
+    },
+    {
+      "row": 3,
+      "date": "14/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Subira",
+      "crew": 3,
+      "gear": "basket trap",
+      "catch": "Tafi 12 / Pono 6",
+      "price": "320 / 250"
+    },
+    {
+      "row": 4,
+      "date": "15/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Amani",
+      "crew": 5,
+      "gear": "ring net",
+      "catch": "Kolekole 22",
+      "price": "350"
+    },
+    {
+      "row": 5,
+      "date": "15/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Furaha",
+      "crew": 2,
+      "gear": "speargun",
+      "catch": "Pono 4.5",
+      "price": "240",
+      "note": "ink blot over the catch cell"
+    },
+    {
+      "row": 6,
+      "date": "15/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Imani",
+      "crew": 3,
+      "gear": "handline",
+      "catch": "Kamba 2",
+      "price": "1850"
+    }
+  ],
+  "expected_records": [
+    {
+      "row": 1,
+      "date": "14/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Upendo",
+      "crew": 4,
+      "gear": "gillnet",
+      "species_local": "pweza",
+      "weight_kg": 7,
+      "price_kes_per_kg": 400
+    },
+    {
+      "row": 2,
+      "date": "14/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Neema",
+      "crew": 2,
+      "gear": "handline",
+      "species_local": "changu",
+      "weight_kg": 11.5,
+      "price_kes_per_kg": 360
+    },
+    {
+      "row": 3,
+      "date": "14/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Subira",
+      "crew": 3,
+      "gear": "basket trap",
+      "species_local": "tafi",
+      "weight_kg": 12,
+      "price_kes_per_kg": 320
+    },
+    {
+      "row": 3,
+      "date": "14/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Subira",
+      "crew": 3,
+      "gear": "basket trap",
+      "species_local": "pono",
+      "weight_kg": 6,
+      "price_kes_per_kg": 250
+    },
+    {
+      "row": 4,
+      "date": "15/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Amani",
+      "crew": 5,
+      "gear": "ring net",
+      "species_local": "kolekole",
+      "weight_kg": 22,
+      "price_kes_per_kg": 350
+    },
+    {
+      "row": 5,
+      "date": "15/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Furaha",
+      "crew": 2,
+      "gear": "speargun",
+      "species_local": "pono",
+      "weight_kg": 4.5,
+      "price_kes_per_kg": 240
+    },
+    {
+      "row": 6,
+      "date": "15/03/24",
+      "landing_site": "Takaungu",
+      "vessel": "Imani",
+      "crew": 3,
+      "gear": "handline",
+      "species_local": "kamba",
+      "weight_kg": 2,
+      "price_kes_per_kg": 1850
+    }
+  ],
+  "note": "Handwritten page: needs the vision LLM OCR engine (Tesseract cannot read handwriting reliably)."
+}

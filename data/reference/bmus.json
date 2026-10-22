@@ -1,0 +1,11 @@
+[
+  {"id": "takaungu", "name": "Takaungu BMU", "landing_site": "Takaungu",
+   "zone_centroid": {"lat": -3.69, "lon": 39.86},
+   "collectors": ["Fatuma Juma", "Hamisi Karisa", "Riziki Mwamba", "Omari Kahindi"]},
+  {"id": "kuruwitu", "name": "Kuruwitu BMU", "landing_site": "Kuruwitu",
+   "zone_centroid": {"lat": -3.80, "lon": 39.84},
+   "collectors": ["Amina Said", "Juma Mwinyi", "Halima Bakari", "Rashid Omar"]},
+  {"id": "vipingo", "name": "Vipingo BMU", "landing_site": "Vipingo",
+   "zone_centroid": {"lat": -3.83, "lon": 39.81},
+   "collectors": ["Zawadi Hamisi", "Bakari Kombo", "Mwanaisha Ali", "Salim Chende"]}
+]

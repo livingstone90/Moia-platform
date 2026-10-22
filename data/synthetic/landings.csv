@@ -1,0 +1,588 @@
+bmu,landing_site,collector,vessel,crew,gear,species_local,weight_kg,price_kes_per_kg,source,landed_at,verified_at,corrected,synthetic
+takaungu,Takaungu,Hamisi Karisa,Bahati,4,handline,pweza,14.8,310.0,voice,2026-09-10T09:06:20.430081+00:00,2026-09-10T16:56:26.310871+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Upendo,3,ring net,kamba,2.0,1490.0,document,2026-09-10T06:11:45.859763+00:00,2026-09-10T11:55:25.854940+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Tumaini,5,basket trap,changu,32.3,375.0,voice,2026-09-10T07:39:21.817278+00:00,2026-09-10T09:10:22.666838+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Upendo,2,ring net,pono,8.4,295.0,voice,2026-09-10T07:51:30.270181+00:00,2026-09-10T21:19:16.826167+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Tumaini,3,basket trap,tafi,6.8,320.0,voice,2026-09-10T05:51:19.087449+00:00,2026-09-10T17:11:21.060445+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Tumaini,3,ring net,changu,13.1,415.0,photo,2026-09-10T08:54:02.319570+00:00,2026-09-10T16:37:52.539352+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Jasiri,4,basket trap,ngisi,7.0,305.0,photo,2026-09-10T07:55:08.176113+00:00,2026-09-10T11:45:39.607577+00:00,True,True
+kuruwitu,Kuruwitu,Halima Bakari,Bahati,4,ring net,changu,22.6,395.0,document,2026-09-10T08:19:54.109768+00:00,2026-09-10T20:33:41.748272+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Furaha,4,ring net,changu,22.9,405.0,voice,2026-09-10T09:26:12.204229+00:00,2026-09-10T11:48:18.393826+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Bahati,4,ring net,tafi,9.6,335.0,voice,2026-09-10T07:09:22.922047+00:00,2026-09-10T08:37:30.443296+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Pendo,2,basket trap,tafi,2.4,355.0,voice,2026-09-10T09:27:21.661996+00:00,2026-09-10T17:45:43.961229+00:00,False,True
+vipingo,Vipingo,Salim Chende,Imani,2,ring net,changu,17.0,385.0,text,2026-09-10T09:50:05.323363+00:00,2026-09-10T19:16:30.235196+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Upendo,2,basket trap,tafi,11.6,350.0,voice,2026-09-10T07:30:27.529004+00:00,2026-09-10T10:32:23.463049+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Tumaini,5,handline,tafi,19.8,305.0,photo,2026-09-10T07:34:48.222827+00:00,2026-09-10T13:25:32.376281+00:00,False,True
+vipingo,Vipingo,Salim Chende,Bahati,4,handline,mkundaji,9.8,250.0,voice,2026-09-10T05:42:45.482608+00:00,2026-09-10T10:57:32.338038+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Subira,3,gillnet,ngisi,8.4,345.0,text,2026-09-10T07:14:43.075615+00:00,2026-09-10T13:06:21.316791+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Baraka,3,basket trap,pono,6.4,240.0,document,2026-09-11T07:07:57.780226+00:00,2026-09-11T21:54:36.814385+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Subira,5,speargun,tafi,7.5,335.0,voice,2026-09-11T07:45:25.334076+00:00,2026-09-11T12:44:33.778812+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Pendo,5,speargun,pono,13.2,225.0,form,2026-09-11T10:24:12.147871+00:00,2026-09-11T11:24:46.732540+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Rehema,2,handline,tafi,2.9,360.0,voice,2026-09-11T08:17:52.392599+00:00,2026-09-11T09:00:32.728354+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Upendo,5,ring net,changu,28.1,385.0,text,2026-09-11T09:50:03.963324+00:00,2026-09-11T10:46:09.014186+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Neema,4,speargun,changu,14.5,415.0,voice,2026-09-11T07:18:14.429272+00:00,2026-09-11T19:07:48.125600+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Neema,2,gillnet,pweza,4.1,390.0,form,2026-09-11T06:54:51.111442+00:00,2026-09-11T21:22:28.603412+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Bahati,2,basket trap,changu,9.9,415.0,voice,2026-09-11T08:31:06.200059+00:00,2026-09-11T19:30:33.900983+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Upendo,5,speargun,pweza,17.3,430.0,text,2026-09-11T09:19:14.592591+00:00,2026-09-11T09:51:06.953775+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Bahati,2,ring net,pweza,5.9,430.0,voice,2026-09-11T08:58:39.315476+00:00,2026-09-11T14:13:35.789268+00:00,True,True
+vipingo,Vipingo,Salim Chende,Upendo,5,handline,pono,12.3,240.0,text,2026-09-11T05:30:49.826713+00:00,2026-09-11T13:38:52.251209+00:00,True,True
+vipingo,Vipingo,Mwanaisha Ali,Amani,5,speargun,pweza,13.1,315.0,photo,2026-09-11T09:13:38.089318+00:00,2026-09-11T17:21:27.835632+00:00,True,True
+vipingo,Vipingo,Zawadi Hamisi,Amani,4,speargun,tafi,21.4,355.0,voice,2026-09-11T09:58:42.951020+00:00,2026-09-11T19:06:25.907043+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Bahati,2,gillnet,pono,6.6,260.0,voice,2026-09-11T08:07:34.280471+00:00,2026-09-11T12:48:05.929510+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Baraka,4,ring net,kolekole,15.6,375.0,text,2026-09-11T09:49:00.096321+00:00,2026-09-11T17:49:23.436358+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Pendo,3,basket trap,tafi,10.6,350.0,voice,2026-09-11T07:30:52.660386+00:00,2026-09-11T08:55:05.328618+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Jasiri,4,ring net,mkundaji,8.1,280.0,text,2026-09-12T08:51:58.238294+00:00,2026-09-12T18:27:05.707450+00:00,True,True
+takaungu,Takaungu,Hamisi Karisa,Baraka,5,speargun,tafi,17.2,315.0,form,2026-09-12T06:03:28.988577+00:00,2026-09-12T17:00:44.326148+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Jasiri,4,basket trap,tafi,14.0,320.0,form,2026-09-12T06:13:45.481753+00:00,2026-09-12T11:48:16.424727+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Amani,4,speargun,pweza,11.8,320.0,photo,2026-09-12T09:24:54.551057+00:00,2026-09-12T11:50:04.682533+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Tumaini,5,ring net,pweza,17.4,415.0,voice,2026-09-12T06:39:25.968043+00:00,2026-09-12T14:17:43.681338+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Pendo,3,basket trap,changu,9.6,355.0,voice,2026-09-12T07:41:14.815091+00:00,2026-09-13T00:04:36.645499+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Neema,5,gillnet,mkundaji,7.9,275.0,text,2026-09-12T09:03:28.011495+00:00,2026-09-12T22:43:26.031545+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Subira,5,gillnet,tafi,21.7,355.0,voice,2026-09-12T06:17:08.529425+00:00,2026-09-12T17:04:39.801002+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Subira,5,basket trap,tafi,11.7,315.0,text,2026-09-12T09:10:54.093851+00:00,2026-09-12T09:57:51.893440+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Amani,2,handline,mkundaji,3.6,270.0,text,2026-09-12T10:00:45.019827+00:00,2026-09-12T17:22:56.915470+00:00,True,True
+kuruwitu,Kuruwitu,Rashid Omar,Furaha,2,handline,changu,18.9,355.0,voice,2026-09-12T08:00:44.737558+00:00,2026-09-12T18:27:27.186530+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Bahati,3,handline,pweza,6.3,355.0,voice,2026-09-12T09:33:24.850495+00:00,2026-09-12T11:16:38.642084+00:00,False,True
+vipingo,Vipingo,Salim Chende,Neema,2,ring net,pweza,7.0,440.0,voice,2026-09-12T07:54:17.132530+00:00,2026-09-12T09:44:16.814300+00:00,True,True
+vipingo,Vipingo,Zawadi Hamisi,Upendo,5,ring net,tafi,23.9,320.0,photo,2026-09-12T10:25:50.113557+00:00,2026-09-12T14:28:20.302332+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Bahati,3,speargun,changu,15.9,395.0,text,2026-09-12T06:02:27.744844+00:00,2026-09-12T14:50:51.203713+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Imani,4,speargun,tafi,24.4,300.0,text,2026-09-12T06:07:06.138994+00:00,2026-09-12T09:57:37.389330+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Tumaini,3,basket trap,kolekole,5.6,355.0,voice,2026-09-13T10:26:49.078054+00:00,2026-09-13T11:54:50.528876+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Bahati,5,ring net,pweza,9.5,385.0,voice,2026-09-13T06:07:14.261440+00:00,2026-09-13T06:55:41.140767+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Upendo,3,basket trap,pono,13.3,285.0,voice,2026-09-13T10:24:33.263804+00:00,2026-09-13T12:25:32.648830+00:00,True,True
+takaungu,Takaungu,Hamisi Karisa,Tumaini,3,ring net,changu,12.4,395.0,text,2026-09-13T07:21:29.763271+00:00,2026-09-13T07:47:31.780622+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Amani,4,gillnet,changu,22.8,335.0,voice,2026-09-13T05:46:22.919196+00:00,2026-09-13T10:36:11.716963+00:00,True,True
+takaungu,Takaungu,Riziki Mwamba,Tumaini,5,speargun,changu,11.3,360.0,text,2026-09-13T05:54:10.160457+00:00,2026-09-13T14:24:11.988902+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Rehema,2,ring net,kolekole,5.4,375.0,text,2026-09-13T09:23:03.432158+00:00,2026-09-13T19:20:57.138025+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Neema,3,gillnet,changu,13.9,365.0,voice,2026-09-13T09:46:20.745807+00:00,2026-09-13T15:11:02.326898+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Tumaini,5,gillnet,kamba,5.0,1940.0,voice,2026-09-13T07:09:09.697662+00:00,2026-09-13T08:15:06.747794+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Rehema,3,basket trap,ngisi,11.2,290.0,voice,2026-09-13T06:20:56.868212+00:00,2026-09-13T13:54:17.163294+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Baraka,4,ring net,tafi,19.5,280.0,document,2026-09-13T10:14:23.622063+00:00,2026-09-13T12:37:52.607649+00:00,False,True
+vipingo,Vipingo,Salim Chende,Pendo,3,gillnet,mkundaji,6.5,305.0,form,2026-09-13T07:30:17.951564+00:00,2026-09-13T15:40:14.911492+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Imani,4,basket trap,pono,19.0,235.0,voice,2026-09-13T09:22:13.542382+00:00,2026-09-13T10:15:38.657957+00:00,False,True
+vipingo,Vipingo,Salim Chende,Bahati,5,gillnet,pweza,11.5,405.0,photo,2026-09-13T06:53:23.913114+00:00,2026-09-13T12:39:14.914597+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Subira,4,basket trap,tafi,7.9,285.0,text,2026-09-13T05:31:04.449803+00:00,2026-09-13T11:15:56.210295+00:00,True,True
+vipingo,Vipingo,Bakari Kombo,Upendo,4,basket trap,ngisi,7.5,325.0,photo,2026-09-13T09:02:37.177188+00:00,2026-09-13T09:32:22.487246+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Tumaini,3,handline,pono,7.5,265.0,document,2026-09-14T08:07:27.311857+00:00,2026-09-14T08:55:18.706251+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Rehema,5,speargun,pono,25.3,230.0,voice,2026-09-14T09:12:31.716948+00:00,2026-09-14T20:14:40.782850+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Pendo,5,speargun,kolekole,44.8,360.0,text,2026-09-14T08:01:36.418292+00:00,2026-09-14T18:45:19.655772+00:00,True,True
+takaungu,Takaungu,Fatuma Juma,Neema,4,handline,pweza,12.0,355.0,photo,2026-09-14T07:22:56.094557+00:00,2026-09-14T08:50:12.364799+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Furaha,3,speargun,kamba,3.8,1560.0,voice,2026-09-14T08:23:28.066800+00:00,2026-09-14T11:09:33.659362+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Neema,5,speargun,changu,34.8,370.0,text,2026-09-14T07:46:50.812755+00:00,2026-09-14T18:58:58.296167+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Bahati,2,handline,changu,7.5,415.0,document,2026-09-14T07:46:52.358609+00:00,2026-09-14T08:21:48.723653+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Bahati,3,handline,kolekole,15.5,390.0,voice,2026-09-14T06:53:27.146088+00:00,2026-09-14T10:53:41.532929+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Imani,2,basket trap,changu,14.9,390.0,text,2026-09-14T07:12:12.983542+00:00,2026-09-14T13:20:20.997724+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Tumaini,2,ring net,changu,6.8,395.0,text,2026-09-14T06:44:25.940127+00:00,2026-09-14T09:05:27.695157+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Subira,5,speargun,kolekole,19.7,340.0,document,2026-09-14T06:53:10.245617+00:00,2026-09-14T08:47:22.897392+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Subira,2,speargun,pweza,3.8,380.0,photo,2026-09-14T07:18:42.051623+00:00,2026-09-14T07:53:46.081287+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Tumaini,3,ring net,kolekole,13.5,385.0,voice,2026-09-14T06:47:56.693946+00:00,2026-09-14T16:27:17.240963+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Furaha,3,handline,tafi,15.7,325.0,photo,2026-09-14T09:36:33.747999+00:00,2026-09-14T19:37:37.238597+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Upendo,5,gillnet,changu,22.3,395.0,voice,2026-09-14T08:53:26.454136+00:00,2026-09-14T21:40:28.831535+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Upendo,5,ring net,tafi,20.3,310.0,voice,2026-09-15T07:09:47.415428+00:00,2026-09-15T08:14:10.472623+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Imani,5,handline,kolekole,32.9,375.0,document,2026-09-15T08:37:55.799552+00:00,2026-09-15T10:03:39.684450+00:00,True,True
+takaungu,Takaungu,Fatuma Juma,Imani,5,handline,mkundaji,16.1,285.0,photo,2026-09-15T07:48:02.415045+00:00,2026-09-15T10:20:28.824748+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Pendo,4,basket trap,mkundaji,16.8,310.0,document,2026-09-15T06:55:04.218893+00:00,2026-09-15T13:59:59.306586+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Neema,4,gillnet,mkundaji,8.2,290.0,photo,2026-09-15T06:50:05.456271+00:00,2026-09-15T13:08:56.375222+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Subira,3,speargun,tafi,13.3,315.0,form,2026-09-15T09:49:31.914889+00:00,2026-09-16T02:05:02.112062+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Bahati,2,handline,pono,7.8,245.0,voice,2026-09-15T09:52:43.465460+00:00,2026-09-15T22:17:33.037263+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Baraka,4,ring net,changu,21.3,395.0,text,2026-09-15T09:43:17.253230+00:00,2026-09-15T10:41:30.344338+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Bahati,5,ring net,pweza,8.8,315.0,voice,2026-09-15T05:34:06.787836+00:00,2026-09-15T06:02:12.993472+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Amani,4,gillnet,changu,39.6,415.0,photo,2026-09-15T08:55:52.209822+00:00,2026-09-15T15:21:01.209203+00:00,False,True
+vipingo,Vipingo,Salim Chende,Furaha,3,gillnet,changu,15.0,380.0,photo,2026-09-15T06:46:52.521360+00:00,2026-09-15T08:02:26.368130+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Pendo,4,basket trap,kamba,4.4,1940.0,voice,2026-09-15T07:06:39.128649+00:00,2026-09-15T08:15:17.078453+00:00,False,True
+vipingo,Vipingo,Salim Chende,Pendo,3,handline,tafi,10.0,280.0,voice,2026-09-15T08:09:22.094573+00:00,2026-09-15T17:55:00.988872+00:00,True,True
+vipingo,Vipingo,Zawadi Hamisi,Amani,5,gillnet,tafi,12.2,295.0,voice,2026-09-15T09:47:37.812931+00:00,2026-09-15T22:16:42.841169+00:00,True,True
+vipingo,Vipingo,Salim Chende,Tumaini,5,handline,pono,12.4,235.0,voice,2026-09-15T07:10:20.641432+00:00,2026-09-15T07:36:04.445176+00:00,True,True
+vipingo,Vipingo,Salim Chende,Bahati,4,speargun,pono,10.5,235.0,text,2026-09-15T05:50:44.014696+00:00,2026-09-15T08:13:19.211605+00:00,True,True
+takaungu,Takaungu,Fatuma Juma,Tumaini,4,handline,changu,23.8,335.0,text,2026-09-16T06:55:43.039460+00:00,2026-09-16T08:40:46.644971+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Subira,3,handline,mkundaji,9.7,290.0,text,2026-09-16T05:46:08.316992+00:00,2026-09-16T06:23:40.742675+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Jasiri,3,gillnet,tafi,12.2,350.0,document,2026-09-16T10:04:41.028271+00:00,2026-09-16T13:53:14.147439+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Jasiri,3,basket trap,changu,13.5,340.0,text,2026-09-16T08:28:18.855728+00:00,2026-09-16T15:14:35.509808+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Bahati,2,basket trap,mkundaji,5.6,270.0,voice,2026-09-16T06:40:18.140566+00:00,2026-09-16T08:37:51.606168+00:00,True,True
+kuruwitu,Kuruwitu,Rashid Omar,Furaha,2,handline,pweza,6.7,435.0,voice,2026-09-16T07:01:39.525448+00:00,2026-09-16T15:13:58.349681+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Imani,2,ring net,pono,8.1,265.0,voice,2026-09-16T08:10:20.969773+00:00,2026-09-16T14:17:24.971893+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Furaha,5,gillnet,pono,8.3,230.0,voice,2026-09-16T08:57:12.596473+00:00,2026-09-16T16:33:39.746487+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Rehema,5,basket trap,tafi,20.1,335.0,voice,2026-09-16T07:29:56.392255+00:00,2026-09-16T10:01:21.731356+00:00,False,True
+vipingo,Vipingo,Salim Chende,Pendo,5,handline,kamba,4.5,1535.0,voice,2026-09-16T07:15:22.103891+00:00,2026-09-17T00:10:31.754951+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Jasiri,4,speargun,pweza,15.0,375.0,text,2026-09-16T08:36:50.609918+00:00,2026-09-16T16:00:22.761555+00:00,True,True
+vipingo,Vipingo,Zawadi Hamisi,Jasiri,4,gillnet,pweza,11.2,445.0,voice,2026-09-16T07:46:38.702193+00:00,2026-09-16T13:28:17.072320+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Upendo,2,gillnet,ngisi,8.3,340.0,voice,2026-09-16T06:02:46.363667+00:00,2026-09-16T07:14:15.082054+00:00,True,True
+vipingo,Vipingo,Mwanaisha Ali,Tumaini,3,handline,ngisi,7.7,305.0,voice,2026-09-16T06:23:59.402008+00:00,2026-09-16T08:27:52.197049+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Furaha,3,speargun,changu,7.8,390.0,voice,2026-09-17T08:33:46.777214+00:00,2026-09-17T12:45:05.794090+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Furaha,2,gillnet,changu,10.0,400.0,document,2026-09-17T05:50:19.229790+00:00,2026-09-17T08:14:52.992847+00:00,True,True
+takaungu,Takaungu,Riziki Mwamba,Baraka,3,gillnet,tafi,12.5,350.0,photo,2026-09-17T06:49:27.758621+00:00,2026-09-17T10:52:27.827350+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Amani,4,handline,pono,16.9,275.0,photo,2026-09-17T06:50:16.172466+00:00,2026-09-17T07:23:54.561020+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Furaha,2,ring net,ngisi,2.7,320.0,text,2026-09-17T06:10:32.112722+00:00,2026-09-17T13:48:51.195091+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Imani,3,handline,mkundaji,6.6,275.0,text,2026-09-17T08:18:22.873833+00:00,2026-09-17T20:07:31.270718+00:00,True,True
+kuruwitu,Kuruwitu,Rashid Omar,Jasiri,3,gillnet,pweza,11.1,355.0,voice,2026-09-17T09:21:04.342920+00:00,2026-09-17T14:05:17.288623+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Baraka,5,basket trap,pweza,14.4,330.0,form,2026-09-17T06:16:41.012018+00:00,2026-09-17T16:28:48.961779+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Furaha,3,speargun,ngisi,5.8,315.0,voice,2026-09-17T06:17:00.724848+00:00,2026-09-17T13:30:56.616119+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Bahati,4,basket trap,kolekole,31.1,370.0,text,2026-09-17T06:35:00.550781+00:00,2026-09-17T10:51:18.345520+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Pendo,5,ring net,kamba,5.0,1955.0,voice,2026-09-17T09:58:42.211914+00:00,2026-09-17T21:46:52.292212+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Neema,2,basket trap,ngisi,6.2,330.0,voice,2026-09-17T05:56:43.725012+00:00,2026-09-17T12:20:02.980498+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Imani,2,ring net,ngisi,5.0,315.0,text,2026-09-17T07:59:53.706492+00:00,2026-09-17T08:28:13.539198+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Baraka,3,handline,tafi,18.3,285.0,document,2026-09-18T09:47:37.199399+00:00,2026-09-18T16:22:58.245119+00:00,True,True
+takaungu,Takaungu,Hamisi Karisa,Bahati,5,gillnet,mkundaji,11.4,310.0,voice,2026-09-18T10:09:05.537590+00:00,2026-09-18T16:16:04.896374+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Subira,3,handline,changu,11.5,350.0,voice,2026-09-18T09:32:03.083364+00:00,2026-09-18T12:01:08.351242+00:00,True,True
+takaungu,Takaungu,Fatuma Juma,Neema,2,ring net,ngisi,6.9,295.0,voice,2026-09-18T08:07:33.409950+00:00,2026-09-18T08:38:17.623453+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Amani,4,ring net,tafi,21.2,365.0,text,2026-09-18T06:29:03.411225+00:00,2026-09-18T09:05:35.406829+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Baraka,4,gillnet,changu,12.9,410.0,text,2026-09-18T07:38:13.323512+00:00,2026-09-18T16:38:58.208952+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Neema,4,basket trap,tafi,13.6,360.0,voice,2026-09-18T06:05:00.803042+00:00,2026-09-18T10:13:50.243866+00:00,True,True
+kuruwitu,Kuruwitu,Rashid Omar,Rehema,4,basket trap,kolekole,11.5,370.0,voice,2026-09-18T06:10:02.691001+00:00,2026-09-18T11:12:06.831900+00:00,True,True
+kuruwitu,Kuruwitu,Halima Bakari,Bahati,5,gillnet,kolekole,20.5,345.0,voice,2026-09-18T06:21:41.864620+00:00,2026-09-18T15:18:27.986964+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Upendo,4,speargun,mkundaji,8.1,300.0,text,2026-09-18T07:30:58.917589+00:00,2026-09-18T08:51:27.317878+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Jasiri,3,ring net,changu,16.1,400.0,voice,2026-09-18T06:31:42.628058+00:00,2026-09-18T07:14:15.183870+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Neema,4,basket trap,pweza,18.2,445.0,voice,2026-09-18T06:04:29.596630+00:00,2026-09-18T15:30:15.437257+00:00,False,True
+vipingo,Vipingo,Salim Chende,Tumaini,5,speargun,ngisi,9.3,285.0,voice,2026-09-18T09:44:11.098806+00:00,2026-09-18T12:05:00.337376+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Tumaini,2,ring net,pweza,6.9,400.0,voice,2026-09-18T10:20:42.090940+00:00,2026-09-18T15:11:35.030142+00:00,True,True
+vipingo,Vipingo,Salim Chende,Pendo,4,handline,pweza,11.9,325.0,document,2026-09-18T06:00:59.988278+00:00,2026-09-18T10:38:58.530784+00:00,True,True
+takaungu,Takaungu,Riziki Mwamba,Pendo,4,handline,changu,24.7,380.0,text,2026-09-19T06:53:14.528951+00:00,2026-09-19T13:01:30.248918+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Rehema,2,basket trap,tafi,4.6,285.0,text,2026-09-19T06:00:48.484850+00:00,2026-09-19T14:06:01.754272+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Imani,4,basket trap,pono,14.1,285.0,text,2026-09-19T07:30:37.198627+00:00,2026-09-19T13:45:55.520975+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Neema,4,handline,changu,14.3,400.0,voice,2026-09-19T07:55:37.923345+00:00,2026-09-19T17:43:47.687414+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Amani,4,gillnet,pweza,7.8,340.0,voice,2026-09-19T09:56:50.328552+00:00,2026-09-19T10:27:15.480269+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Pendo,4,handline,mkundaji,12.1,320.0,form,2026-09-19T06:13:18.541652+00:00,2026-09-19T07:21:57.869607+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Imani,5,speargun,tafi,9.5,305.0,text,2026-09-19T07:20:29.250746+00:00,2026-09-19T14:36:30.347337+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Baraka,2,ring net,pweza,11.2,305.0,voice,2026-09-19T06:40:22.575610+00:00,2026-09-19T07:30:35.238484+00:00,True,True
+vipingo,Vipingo,Zawadi Hamisi,Neema,4,speargun,tafi,26.2,355.0,text,2026-09-19T09:43:55.900338+00:00,2026-09-20T01:31:11.570687+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Bahati,3,handline,pono,16.1,240.0,voice,2026-09-19T10:07:13.590450+00:00,2026-09-19T16:51:37.976715+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Subira,4,ring net,changu,11.7,395.0,form,2026-09-19T10:08:40.404129+00:00,2026-09-19T16:22:00.220581+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Bahati,2,basket trap,kolekole,9.7,385.0,form,2026-09-19T09:49:55.829330+00:00,2026-09-19T14:09:45.005295+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Amani,5,gillnet,kolekole,14.3,395.0,voice,2026-09-19T06:24:12.212057+00:00,2026-09-19T15:38:33.885390+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Imani,2,speargun,pono,12.6,245.0,voice,2026-09-20T09:33:22.582428+00:00,2026-09-20T13:20:52.152662+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Bahati,5,handline,kamba,3.2,1410.0,form,2026-09-20T07:57:56.211876+00:00,2026-09-20T12:22:30.461201+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Tumaini,3,basket trap,pweza,11.8,410.0,text,2026-09-20T06:13:04.574248+00:00,2026-09-20T08:42:37.749045+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Baraka,3,gillnet,tafi,8.2,310.0,voice,2026-09-20T09:18:01.402080+00:00,2026-09-20T21:35:09.234818+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Upendo,2,handline,pweza,6.6,310.0,photo,2026-09-20T05:53:54.847124+00:00,2026-09-20T06:49:18.557596+00:00,True,True
+takaungu,Takaungu,Riziki Mwamba,Jasiri,2,gillnet,kolekole,7.8,370.0,voice,2026-09-20T09:12:54.796195+00:00,2026-09-20T13:04:33.468981+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Amani,2,gillnet,ngisi,4.7,340.0,document,2026-09-20T08:44:36.121803+00:00,2026-09-20T10:59:24.274354+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Baraka,3,basket trap,kamba,2.0,1850.0,photo,2026-09-20T09:19:14.049066+00:00,2026-09-20T23:00:59.711224+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Rehema,4,basket trap,pono,13.4,235.0,photo,2026-09-20T08:37:42.586599+00:00,2026-09-20T10:17:09.485179+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Subira,3,basket trap,mkundaji,9.2,285.0,text,2026-09-20T08:48:12.423688+00:00,2026-09-20T12:56:19.747408+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Imani,2,basket trap,kamba,1.2,1505.0,voice,2026-09-20T08:31:23.678857+00:00,2026-09-20T12:39:23.871421+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Imani,4,gillnet,tafi,10.9,290.0,document,2026-09-20T10:16:38.320818+00:00,2026-09-20T11:53:48.250639+00:00,False,True
+vipingo,Vipingo,Salim Chende,Pendo,3,gillnet,changu,21.2,400.0,text,2026-09-20T06:28:27.683891+00:00,2026-09-20T08:39:34.852949+00:00,False,True
+vipingo,Vipingo,Salim Chende,Jasiri,3,speargun,ngisi,7.5,340.0,photo,2026-09-20T06:56:37.366396+00:00,2026-09-20T18:35:36.661796+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Bahati,5,speargun,changu,25.7,390.0,photo,2026-09-20T06:35:57.231312+00:00,2026-09-20T09:20:32.588428+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Subira,3,handline,tafi,6.1,335.0,document,2026-09-20T07:32:38.580782+00:00,2026-09-20T10:50:02.539504+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Rehema,4,speargun,kolekole,15.4,380.0,voice,2026-09-21T10:00:18.507821+00:00,2026-09-21T15:51:07.344559+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Imani,4,basket trap,ngisi,9.0,340.0,form,2026-09-21T09:56:55.743092+00:00,2026-09-21T14:02:51.166798+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Neema,2,gillnet,kamba,1.7,1865.0,form,2026-09-21T06:52:50.461818+00:00,2026-09-21T07:53:22.332577+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Bahati,2,handline,pweza,3.4,385.0,voice,2026-09-21T05:54:21.792729+00:00,2026-09-21T07:06:44.083290+00:00,True,True
+takaungu,Takaungu,Hamisi Karisa,Imani,5,speargun,kolekole,30.0,385.0,text,2026-09-21T08:42:09.499246+00:00,2026-09-21T09:42:32.704696+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Subira,5,handline,tafi,30.4,345.0,text,2026-09-21T09:20:48.320387+00:00,2026-09-21T11:02:37.960438+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Upendo,5,speargun,pono,26.9,275.0,text,2026-09-21T09:36:00.470067+00:00,2026-09-21T14:32:10.088421+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Upendo,4,basket trap,changu,10.2,355.0,text,2026-09-21T06:28:32.818398+00:00,2026-09-21T10:20:53.177932+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Imani,2,handline,pono,7.0,275.0,text,2026-09-21T09:35:18.251785+00:00,2026-09-21T10:03:19.477689+00:00,True,True
+kuruwitu,Kuruwitu,Rashid Omar,Subira,4,gillnet,changu,20.8,370.0,text,2026-09-21T06:45:27.160931+00:00,2026-09-21T07:19:51.688171+00:00,False,True
+vipingo,Vipingo,Salim Chende,Jasiri,4,speargun,tafi,15.1,335.0,text,2026-09-21T07:20:57.721747+00:00,2026-09-21T16:02:22.331859+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Rehema,4,handline,pono,9.1,265.0,text,2026-09-21T07:13:20.639616+00:00,2026-09-21T16:11:33.831510+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Upendo,2,speargun,changu,6.7,400.0,text,2026-09-21T07:31:44.037682+00:00,2026-09-21T14:54:47.688557+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Subira,5,speargun,pono,14.6,270.0,form,2026-09-21T05:44:09.902641+00:00,2026-09-21T21:01:50.576278+00:00,True,True
+vipingo,Vipingo,Bakari Kombo,Neema,2,gillnet,changu,10.7,415.0,document,2026-09-21T05:46:18.255413+00:00,2026-09-21T06:27:52.743429+00:00,True,True
+vipingo,Vipingo,Bakari Kombo,Imani,2,handline,tafi,5.1,300.0,photo,2026-09-21T06:52:38.655044+00:00,2026-09-21T18:32:56.332208+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Tumaini,3,ring net,mkundaji,7.6,300.0,text,2026-09-22T07:04:05.688592+00:00,2026-09-22T07:44:10.096020+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Pendo,3,speargun,kolekole,7.5,365.0,document,2026-09-22T09:15:07.398449+00:00,2026-09-22T23:19:55.841473+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Subira,4,ring net,pono,8.9,250.0,photo,2026-09-22T06:24:23.252841+00:00,2026-09-22T07:55:08.671405+00:00,True,True
+takaungu,Takaungu,Riziki Mwamba,Bahati,3,basket trap,tafi,12.4,290.0,voice,2026-09-22T09:02:36.858699+00:00,2026-09-22T22:07:40.316319+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Jasiri,4,basket trap,kolekole,21.4,385.0,voice,2026-09-22T07:13:56.519699+00:00,2026-09-22T08:13:17.168901+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Baraka,4,speargun,pweza,5.8,400.0,voice,2026-09-22T07:45:40.999923+00:00,2026-09-22T08:30:08.017423+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Rehema,5,gillnet,tafi,16.1,365.0,text,2026-09-22T07:42:49.155229+00:00,2026-09-22T12:01:09.798882+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Jasiri,4,handline,kolekole,22.6,395.0,voice,2026-09-22T06:54:12.374494+00:00,2026-09-22T12:26:50.450098+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Neema,2,ring net,kolekole,5.6,350.0,voice,2026-09-22T09:00:32.189423+00:00,2026-09-22T10:26:18.460023+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Pendo,2,basket trap,pweza,5.2,340.0,form,2026-09-22T09:23:46.569297+00:00,2026-09-22T19:20:19.054731+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Amani,3,basket trap,mkundaji,7.5,275.0,document,2026-09-22T08:47:18.011251+00:00,2026-09-22T12:41:09.804087+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Pendo,2,speargun,ngisi,7.2,295.0,document,2026-09-22T07:44:53.859312+00:00,2026-09-22T09:58:56.376601+00:00,True,True
+vipingo,Vipingo,Bakari Kombo,Rehema,3,basket trap,tafi,11.4,325.0,text,2026-09-22T09:11:25.229997+00:00,2026-09-22T10:42:28.300089+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Bahati,2,speargun,tafi,9.2,340.0,voice,2026-09-22T06:08:48.582453+00:00,2026-09-22T08:59:48.222955+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Neema,2,handline,mkundaji,3.0,280.0,voice,2026-09-23T06:33:20.048892+00:00,2026-09-23T11:48:29.851929+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Pendo,3,handline,tafi,8.6,345.0,voice,2026-09-23T05:47:02.624766+00:00,2026-09-23T15:29:29.189997+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Pendo,2,speargun,pweza,7.6,320.0,voice,2026-09-23T09:17:54.516045+00:00,2026-09-23T14:20:41.993366+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Jasiri,3,speargun,tafi,11.7,290.0,text,2026-09-23T08:11:47.283095+00:00,2026-09-23T10:51:19.254212+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Rehema,4,handline,tafi,13.0,295.0,text,2026-09-23T07:46:44.050667+00:00,2026-09-23T15:22:53.171978+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Amani,5,gillnet,tafi,19.2,295.0,document,2026-09-23T06:03:06.856613+00:00,2026-09-23T18:07:31.157219+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Subira,3,basket trap,kolekole,11.3,385.0,voice,2026-09-23T07:21:11.373865+00:00,2026-09-23T11:17:22.410549+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Neema,4,speargun,pweza,11.6,405.0,document,2026-09-23T09:02:39.407221+00:00,2026-09-23T15:28:57.145944+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Jasiri,5,handline,ngisi,9.0,335.0,voice,2026-09-23T08:41:38.798920+00:00,2026-09-23T14:54:02.334245+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Amani,4,handline,pweza,6.0,380.0,voice,2026-09-23T07:33:36.329274+00:00,2026-09-23T23:21:54.150970+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Tumaini,3,basket trap,tafi,9.0,345.0,form,2026-09-23T05:40:05.203464+00:00,2026-09-23T09:59:45.430266+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Upendo,3,basket trap,changu,7.0,330.0,text,2026-09-23T09:37:39.039238+00:00,2026-09-23T12:03:04.361655+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Neema,4,ring net,changu,10.9,400.0,text,2026-09-23T05:31:28.410268+00:00,2026-09-23T13:09:44.089893+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Subira,4,ring net,tafi,23.2,315.0,photo,2026-09-23T10:03:00.159920+00:00,2026-09-24T04:04:34.076274+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Amani,5,gillnet,mkundaji,10.3,300.0,text,2026-09-23T08:37:36.839398+00:00,2026-09-23T14:38:24.039119+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Amani,5,speargun,ngisi,11.6,295.0,voice,2026-09-24T06:47:00.078245+00:00,2026-09-24T10:15:18.914382+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Neema,3,basket trap,kamba,1.3,1560.0,voice,2026-09-24T07:47:52.532733+00:00,2026-09-24T13:12:50.194177+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Furaha,3,speargun,pweza,13.1,395.0,text,2026-09-24T08:06:09.246325+00:00,2026-09-24T09:41:27.781833+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Upendo,2,gillnet,pweza,7.1,380.0,text,2026-09-24T06:14:39.116397+00:00,2026-09-24T06:43:48.508986+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Imani,2,basket trap,kolekole,5.1,355.0,voice,2026-09-24T06:12:39.581479+00:00,2026-09-24T09:15:52.992016+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Neema,4,speargun,pweza,9.9,365.0,voice,2026-09-24T07:12:44.473143+00:00,2026-09-24T18:32:19.398739+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Furaha,3,gillnet,changu,11.4,405.0,voice,2026-09-24T07:44:33.001153+00:00,2026-09-24T08:41:05.850724+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Tumaini,2,handline,ngisi,4.2,340.0,voice,2026-09-24T09:26:04.497301+00:00,2026-09-24T10:07:12.898371+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Bahati,3,gillnet,pweza,6.7,315.0,voice,2026-09-24T07:15:23.760947+00:00,2026-09-24T09:19:43.272168+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Jasiri,2,speargun,changu,8.3,330.0,text,2026-09-24T07:48:50.773577+00:00,2026-09-24T19:34:08.313859+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Pendo,3,basket trap,pweza,14.4,420.0,voice,2026-09-24T10:03:27.986969+00:00,2026-09-24T13:54:39.566566+00:00,False,True
+vipingo,Vipingo,Salim Chende,Jasiri,3,ring net,ngisi,5.2,325.0,photo,2026-09-24T06:04:20.365812+00:00,2026-09-24T21:19:56.673324+00:00,False,True
+vipingo,Vipingo,Salim Chende,Upendo,4,speargun,pweza,21.1,350.0,voice,2026-09-24T06:53:59.458031+00:00,2026-09-24T07:28:06.680639+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Pendo,3,basket trap,mkundaji,17.2,295.0,form,2026-09-24T06:37:46.587650+00:00,2026-09-24T07:08:15.989271+00:00,False,True
+vipingo,Vipingo,Salim Chende,Neema,3,basket trap,pweza,4.4,365.0,document,2026-09-24T07:51:56.772078+00:00,2026-09-24T15:10:15.944787+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Neema,4,gillnet,pono,8.2,285.0,text,2026-09-26T10:04:54.381613+00:00,2026-09-26T13:37:19.472444+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Amani,3,ring net,pono,3.2,230.0,form,2026-09-26T06:25:46.210842+00:00,2026-09-26T16:04:56.794346+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Jasiri,3,gillnet,ngisi,7.4,300.0,voice,2026-09-26T07:47:56.381022+00:00,2026-09-26T18:45:16.972770+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Jasiri,3,gillnet,ngisi,4.3,330.0,text,2026-09-26T09:25:13.696020+00:00,2026-09-26T11:05:09.819253+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Amani,4,speargun,pweza,17.2,395.0,document,2026-09-26T07:44:09.442354+00:00,2026-09-26T09:42:17.694075+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Subira,2,ring net,pweza,4.0,435.0,document,2026-09-26T06:35:58.459591+00:00,2026-09-26T13:56:49.268055+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Neema,4,ring net,pono,9.0,255.0,voice,2026-09-26T06:53:42.279143+00:00,2026-09-26T14:46:33.440623+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Neema,5,gillnet,changu,20.9,365.0,voice,2026-09-26T05:39:24.679221+00:00,2026-09-26T07:08:26.351943+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Bahati,4,basket trap,kolekole,15.0,395.0,form,2026-09-26T07:12:58.421517+00:00,2026-09-26T09:47:04.868747+00:00,True,True
+kuruwitu,Kuruwitu,Halima Bakari,Jasiri,2,basket trap,ngisi,3.6,325.0,voice,2026-09-26T07:50:55.044054+00:00,2026-09-26T17:42:18.593136+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Amani,3,ring net,tafi,8.5,310.0,photo,2026-09-26T06:10:09.757425+00:00,2026-09-26T07:47:57.188269+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Neema,3,gillnet,changu,13.4,390.0,voice,2026-09-26T08:08:44.319975+00:00,2026-09-26T09:02:23.411228+00:00,False,True
+vipingo,Vipingo,Salim Chende,Pendo,4,basket trap,pono,13.6,280.0,voice,2026-09-26T06:16:17.123476+00:00,2026-09-26T12:11:56.399408+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Subira,4,ring net,kolekole,28.1,390.0,document,2026-09-26T07:35:04.613202+00:00,2026-09-26T13:40:52.397764+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Pendo,4,basket trap,kamba,1.8,1890.0,voice,2026-09-26T10:27:16.971717+00:00,2026-09-26T10:56:51.151480+00:00,False,True
+vipingo,Vipingo,Salim Chende,Subira,5,speargun,kolekole,16.9,330.0,voice,2026-09-26T08:43:04.527299+00:00,2026-09-26T12:25:14.688453+00:00,True,True
+vipingo,Vipingo,Salim Chende,Pendo,5,ring net,changu,17.0,345.0,text,2026-09-26T08:09:29.816664+00:00,2026-09-26T11:20:07.750242+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Subira,2,handline,pono,3.7,270.0,voice,2026-09-27T08:31:12.493307+00:00,2026-09-27T18:22:29.145243+00:00,True,True
+takaungu,Takaungu,Hamisi Karisa,Bahati,2,ring net,tafi,9.1,320.0,form,2026-09-27T06:07:21.259465+00:00,2026-09-27T14:55:36.385199+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Upendo,5,gillnet,changu,13.4,340.0,voice,2026-09-27T10:21:34.002850+00:00,2026-09-27T11:07:59.077802+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Tumaini,2,gillnet,tafi,6.5,315.0,text,2026-09-27T07:57:24.374794+00:00,2026-09-27T17:15:15.857709+00:00,True,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Upendo,3,basket trap,pweza,6.2,410.0,text,2026-09-27T09:27:50.050769+00:00,2026-09-27T13:15:48.004682+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Tumaini,2,ring net,tafi,8.6,360.0,voice,2026-09-27T10:15:29.101625+00:00,2026-09-27T18:25:53.160040+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Imani,4,basket trap,tafi,17.7,295.0,voice,2026-09-27T09:43:32.058664+00:00,2026-09-27T13:12:50.391240+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Jasiri,5,handline,changu,15.6,350.0,voice,2026-09-27T09:38:08.010091+00:00,2026-09-27T20:03:18.506520+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Bahati,5,speargun,mkundaji,10.2,275.0,text,2026-09-27T06:03:12.174611+00:00,2026-09-27T08:43:09.792965+00:00,True,True
+vipingo,Vipingo,Zawadi Hamisi,Furaha,5,ring net,tafi,19.2,330.0,text,2026-09-27T06:31:24.713110+00:00,2026-09-27T10:30:16.709818+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Subira,4,handline,kolekole,25.4,365.0,document,2026-09-27T09:07:44.202268+00:00,2026-09-27T17:16:54.369524+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Rehema,5,speargun,mkundaji,11.8,280.0,voice,2026-09-27T09:09:55.389973+00:00,2026-09-27T12:32:52.933829+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Rehema,3,basket trap,tafi,7.5,330.0,voice,2026-09-27T05:49:33.592215+00:00,2026-09-27T06:17:11.721215+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Bahati,4,basket trap,pweza,13.3,315.0,text,2026-09-28T08:42:01.783330+00:00,2026-09-28T10:07:23.026044+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Furaha,5,ring net,pweza,8.2,340.0,document,2026-09-28T10:09:13.969101+00:00,2026-09-28T11:37:44.692417+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Jasiri,2,ring net,changu,7.2,410.0,photo,2026-09-28T08:02:53.732799+00:00,2026-09-28T12:20:43.873166+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Neema,4,ring net,tafi,9.8,295.0,voice,2026-09-28T10:02:21.939043+00:00,2026-09-28T13:40:11.506343+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Pendo,5,basket trap,pono,14.3,285.0,text,2026-09-28T05:45:26.304329+00:00,2026-09-28T15:42:57.613267+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Bahati,3,gillnet,mkundaji,5.5,315.0,document,2026-09-28T06:52:16.087245+00:00,2026-09-28T08:01:23.716251+00:00,True,True
+kuruwitu,Kuruwitu,Rashid Omar,Rehema,5,gillnet,kolekole,20.3,360.0,voice,2026-09-28T09:02:17.440365+00:00,2026-09-28T23:05:32.940087+00:00,True,True
+kuruwitu,Kuruwitu,Rashid Omar,Furaha,4,handline,kolekole,21.1,345.0,voice,2026-09-28T05:57:35.083670+00:00,2026-09-28T18:17:43.828305+00:00,True,True
+kuruwitu,Kuruwitu,Rashid Omar,Imani,2,ring net,tafi,6.3,355.0,photo,2026-09-28T08:04:50.172534+00:00,2026-09-28T09:24:19.813371+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Baraka,5,speargun,ngisi,12.9,285.0,text,2026-09-28T05:44:03.112894+00:00,2026-09-28T06:56:28.648738+00:00,True,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Pendo,3,handline,tafi,13.4,300.0,photo,2026-09-28T09:36:13.316882+00:00,2026-09-28T12:36:06.670664+00:00,True,True
+vipingo,Vipingo,Salim Chende,Rehema,4,basket trap,ngisi,7.8,325.0,voice,2026-09-28T06:08:12.532511+00:00,2026-09-28T07:50:06.265665+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Imani,4,gillnet,pono,35.2,270.0,voice,2026-09-28T06:12:46.568887+00:00,2026-09-28T09:12:47.068587+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Neema,5,gillnet,pweza,17.8,350.0,form,2026-09-28T09:02:16.210523+00:00,2026-09-29T00:29:30.359148+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Amani,3,ring net,kolekole,14.3,345.0,text,2026-09-28T09:47:23.682788+00:00,2026-09-28T17:25:06.874894+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Neema,5,basket trap,pono,13.2,235.0,voice,2026-09-29T07:48:08.726796+00:00,2026-09-29T19:56:05.929800+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Upendo,4,gillnet,tafi,15.7,295.0,form,2026-09-29T06:21:37.505808+00:00,2026-09-29T07:47:45.054107+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Pendo,5,gillnet,tafi,30.6,295.0,text,2026-09-29T09:31:32.540748+00:00,2026-09-29T12:37:45.782765+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Amani,3,ring net,tafi,6.5,295.0,form,2026-09-29T09:32:52.391991+00:00,2026-09-29T11:15:44.217153+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Amani,3,handline,mkundaji,10.8,290.0,text,2026-09-29T08:57:12.037519+00:00,2026-09-29T10:55:13.398616+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Imani,3,ring net,pweza,11.3,350.0,voice,2026-09-29T09:27:50.972147+00:00,2026-09-29T13:10:06.251527+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Upendo,3,gillnet,kolekole,12.3,335.0,voice,2026-09-29T07:04:04.956460+00:00,2026-09-29T09:18:53.270930+00:00,True,True
+kuruwitu,Kuruwitu,Rashid Omar,Upendo,5,gillnet,pono,17.2,220.0,voice,2026-09-29T08:29:29.642571+00:00,2026-09-29T10:35:29.721718+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Subira,5,basket trap,ngisi,13.7,310.0,voice,2026-09-29T10:25:10.726889+00:00,2026-09-29T16:53:17.245627+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Baraka,5,ring net,mkundaji,6.8,290.0,photo,2026-09-29T06:54:10.066854+00:00,2026-09-29T07:36:36.965579+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Jasiri,4,basket trap,pweza,15.6,355.0,text,2026-09-29T08:48:13.084285+00:00,2026-09-29T09:20:03.537389+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Imani,3,speargun,tafi,13.2,355.0,voice,2026-09-29T06:14:14.134988+00:00,2026-09-29T08:30:13.508378+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Imani,5,basket trap,changu,20.2,370.0,voice,2026-09-29T07:33:38.324328+00:00,2026-09-29T10:16:53.153925+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Rehema,3,ring net,kolekole,17.0,395.0,text,2026-09-29T05:39:54.516790+00:00,2026-09-29T14:43:37.745674+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Rehema,3,basket trap,ngisi,4.9,305.0,text,2026-09-29T07:17:48.441548+00:00,2026-09-29T17:09:31.806788+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Bahati,4,handline,pweza,9.2,365.0,photo,2026-09-29T05:30:35.200895+00:00,2026-09-29T06:23:38.615306+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Pendo,4,speargun,tafi,19.2,295.0,document,2026-09-29T07:01:27.718929+00:00,2026-09-29T08:40:34.121318+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Bahati,3,ring net,mkundaji,9.2,265.0,text,2026-09-30T05:47:14.952278+00:00,2026-09-30T06:22:30.199038+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Neema,3,gillnet,ngisi,7.3,300.0,voice,2026-09-30T08:10:32.904552+00:00,2026-09-30T09:44:31.298746+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Tumaini,2,speargun,tafi,4.6,315.0,text,2026-09-30T08:48:56.025392+00:00,2026-09-30T10:12:14.576169+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Tumaini,3,basket trap,changu,9.5,390.0,voice,2026-09-30T07:36:34.290492+00:00,2026-09-30T14:33:59.358661+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Subira,4,basket trap,changu,19.2,405.0,voice,2026-09-30T07:13:50.580224+00:00,2026-09-30T22:12:01.511601+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Neema,5,speargun,kolekole,10.7,340.0,voice,2026-09-30T06:07:52.000376+00:00,2026-09-30T07:09:25.145554+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Amani,2,handline,pweza,5.7,440.0,photo,2026-09-30T06:09:18.416897+00:00,2026-09-30T06:40:15.194752+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Neema,4,gillnet,kamba,2.1,1860.0,voice,2026-09-30T06:31:02.273107+00:00,2026-09-30T10:47:01.484217+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Bahati,4,gillnet,pono,19.5,300.0,voice,2026-09-30T07:37:53.676149+00:00,2026-09-30T19:56:30.244689+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Rehema,4,gillnet,kolekole,10.3,395.0,text,2026-09-30T09:51:09.614759+00:00,2026-09-30T21:29:54.298733+00:00,True,True
+vipingo,Vipingo,Salim Chende,Upendo,2,speargun,changu,10.3,390.0,voice,2026-09-30T07:52:32.160311+00:00,2026-09-30T10:00:41.210979+00:00,False,True
+vipingo,Vipingo,Salim Chende,Rehema,2,basket trap,changu,9.6,415.0,photo,2026-09-30T07:04:53.972345+00:00,2026-09-30T08:17:27.758586+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Baraka,2,ring net,tafi,7.4,325.0,voice,2026-09-30T05:30:18.917888+00:00,2026-09-30T06:41:46.462648+00:00,True,True
+vipingo,Vipingo,Salim Chende,Rehema,3,ring net,tafi,23.1,320.0,voice,2026-09-30T09:56:48.160555+00:00,2026-09-30T10:55:25.234556+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Imani,4,speargun,tafi,10.4,305.0,voice,2026-10-01T08:07:42.740313+00:00,2026-10-01T10:48:51.030278+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Imani,2,basket trap,changu,7.1,410.0,document,2026-10-01T08:19:50.214213+00:00,2026-10-01T23:44:39.586043+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Furaha,3,handline,kolekole,30.0,390.0,text,2026-10-01T06:12:56.884091+00:00,2026-10-01T06:48:34.944894+00:00,True,True
+takaungu,Takaungu,Fatuma Juma,Neema,4,speargun,changu,23.4,410.0,voice,2026-10-01T09:57:20.198110+00:00,2026-10-01T12:44:55.199309+00:00,True,True
+takaungu,Takaungu,Hamisi Karisa,Imani,5,gillnet,changu,14.3,410.0,photo,2026-10-01T09:30:40.732213+00:00,2026-10-01T17:24:00.355634+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Pendo,5,basket trap,mkundaji,14.2,305.0,text,2026-10-01T08:07:37.104467+00:00,2026-10-01T15:51:50.813363+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Rehema,3,speargun,ngisi,4.9,315.0,photo,2026-10-01T07:04:35.388059+00:00,2026-10-01T10:47:19.821101+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Imani,2,gillnet,ngisi,3.4,280.0,photo,2026-10-01T09:55:00.339872+00:00,2026-10-01T12:13:29.404376+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Pendo,4,handline,kolekole,9.4,355.0,text,2026-10-01T07:43:19.821242+00:00,2026-10-01T11:49:42.828809+00:00,False,True
+vipingo,Vipingo,Salim Chende,Tumaini,4,ring net,tafi,15.3,375.0,voice,2026-10-01T08:46:31.209725+00:00,2026-10-01T17:14:23.057783+00:00,True,True
+vipingo,Vipingo,Bakari Kombo,Rehema,3,speargun,pweza,6.9,420.0,photo,2026-10-01T05:44:29.540891+00:00,2026-10-01T16:45:07.179762+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Upendo,4,gillnet,mkundaji,16.6,300.0,document,2026-10-01T07:33:42.752313+00:00,2026-10-01T09:23:06.190198+00:00,True,True
+vipingo,Vipingo,Bakari Kombo,Jasiri,4,speargun,kolekole,11.3,335.0,voice,2026-10-01T07:33:46.743979+00:00,2026-10-01T12:40:39.235208+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Subira,4,gillnet,pweza,10.6,395.0,voice,2026-10-03T05:31:06.034389+00:00,2026-10-03T06:05:43.011863+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Imani,3,handline,pono,5.2,295.0,text,2026-10-03T08:01:32.850683+00:00,2026-10-03T16:08:52.666946+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Baraka,3,gillnet,pweza,13.1,355.0,text,2026-10-03T09:34:03.980137+00:00,2026-10-03T13:22:42.625251+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Furaha,3,basket trap,kolekole,19.9,335.0,text,2026-10-03T05:42:11.266613+00:00,2026-10-03T08:09:49.837526+00:00,True,True
+takaungu,Takaungu,Hamisi Karisa,Pendo,3,speargun,changu,16.1,330.0,voice,2026-10-03T06:32:30.898041+00:00,2026-10-03T08:01:08.032055+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Jasiri,5,gillnet,pono,12.3,265.0,form,2026-10-03T07:11:23.931741+00:00,2026-10-03T10:06:16.810632+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Rehema,4,ring net,tafi,10.6,330.0,voice,2026-10-03T06:22:51.430108+00:00,2026-10-03T09:16:56.068582+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Rehema,4,ring net,tafi,14.1,355.0,voice,2026-10-03T08:36:46.157312+00:00,2026-10-03T14:32:48.368251+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Rehema,4,ring net,pono,20.1,240.0,photo,2026-10-03T09:48:34.720219+00:00,2026-10-03T10:39:39.525889+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Pendo,5,gillnet,tafi,17.4,375.0,text,2026-10-03T07:06:49.276639+00:00,2026-10-03T07:34:08.092432+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Upendo,2,speargun,ngisi,5.1,300.0,voice,2026-10-03T06:19:09.907455+00:00,2026-10-03T09:32:10.592694+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Tumaini,2,handline,ngisi,4.9,300.0,voice,2026-10-03T09:43:15.860761+00:00,2026-10-03T10:08:13.797331+00:00,True,True
+vipingo,Vipingo,Salim Chende,Tumaini,4,speargun,changu,17.8,330.0,photo,2026-10-03T06:25:05.321807+00:00,2026-10-03T11:57:27.585487+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Neema,4,gillnet,tafi,10.3,345.0,voice,2026-10-03T07:36:07.105066+00:00,2026-10-03T12:55:55.056425+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Pendo,3,speargun,pweza,5.7,310.0,text,2026-10-03T09:06:57.489294+00:00,2026-10-03T09:45:10.730914+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Pendo,4,handline,tafi,13.9,305.0,text,2026-10-03T07:53:59.119413+00:00,2026-10-03T11:50:51.636641+00:00,True,True
+takaungu,Takaungu,Riziki Mwamba,Pendo,3,ring net,ngisi,6.0,340.0,voice,2026-10-04T06:36:40.432329+00:00,2026-10-04T10:30:16.063353+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Bahati,5,handline,pweza,12.0,440.0,voice,2026-10-04T08:34:06.812211+00:00,2026-10-04T12:08:33.996081+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Jasiri,3,ring net,pweza,11.5,325.0,photo,2026-10-04T07:04:03.815798+00:00,2026-10-04T08:39:47.939654+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Bahati,4,basket trap,changu,23.2,385.0,document,2026-10-04T07:30:27.322229+00:00,2026-10-04T23:52:00.550154+00:00,True,True
+takaungu,Takaungu,Riziki Mwamba,Subira,4,gillnet,tafi,18.7,350.0,text,2026-10-04T05:46:38.928585+00:00,2026-10-04T08:59:41.305118+00:00,True,True
+takaungu,Takaungu,Hamisi Karisa,Amani,3,gillnet,pweza,11.9,320.0,form,2026-10-04T05:48:17.659356+00:00,2026-10-04T12:46:59.738527+00:00,True,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Subira,3,ring net,pweza,5.4,320.0,document,2026-10-04T06:38:24.647975+00:00,2026-10-04T11:54:43.219683+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Baraka,4,basket trap,kolekole,16.5,375.0,photo,2026-10-04T07:17:55.192310+00:00,2026-10-04T13:12:14.389991+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Imani,3,gillnet,pweza,8.6,365.0,voice,2026-10-04T08:11:55.465902+00:00,2026-10-04T09:32:48.114339+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Furaha,4,ring net,changu,13.9,360.0,form,2026-10-04T06:33:34.813118+00:00,2026-10-04T13:27:38.567891+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Imani,3,basket trap,tafi,19.0,300.0,voice,2026-10-04T08:42:48.666979+00:00,2026-10-04T17:31:55.195637+00:00,False,True
+vipingo,Vipingo,Salim Chende,Jasiri,4,ring net,mkundaji,8.9,305.0,photo,2026-10-04T09:50:01.537541+00:00,2026-10-04T12:27:37.009384+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Pendo,3,handline,tafi,11.0,310.0,text,2026-10-04T06:04:23.319238+00:00,2026-10-04T14:15:16.905261+00:00,False,True
+vipingo,Vipingo,Salim Chende,Neema,3,basket trap,mkundaji,7.8,290.0,text,2026-10-04T09:49:26.164815+00:00,2026-10-04T20:08:25.949977+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Jasiri,3,handline,tafi,19.4,315.0,voice,2026-10-04T05:54:03.030049+00:00,2026-10-04T10:15:26.202656+00:00,False,True
+vipingo,Vipingo,Salim Chende,Baraka,5,basket trap,pono,9.0,230.0,voice,2026-10-04T10:01:16.481423+00:00,2026-10-04T12:16:47.176526+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Furaha,5,speargun,pweza,10.5,330.0,text,2026-10-05T08:07:14.653087+00:00,2026-10-05T12:11:21.281730+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Neema,4,gillnet,tafi,14.5,305.0,text,2026-10-05T05:40:02.105281+00:00,2026-10-05T19:13:08.606021+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Neema,3,speargun,pono,7.1,265.0,voice,2026-10-05T07:30:53.095565+00:00,2026-10-05T09:05:21.173438+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Subira,2,basket trap,ngisi,9.0,335.0,text,2026-10-05T07:49:41.813137+00:00,2026-10-05T08:51:45.530932+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Imani,4,gillnet,tafi,9.4,350.0,voice,2026-10-05T06:17:29.166944+00:00,2026-10-05T15:38:48.508684+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Furaha,2,speargun,pweza,4.2,350.0,document,2026-10-05T08:19:00.730939+00:00,2026-10-05T13:16:55.628481+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Neema,4,ring net,kolekole,13.7,385.0,voice,2026-10-05T09:04:44.558198+00:00,2026-10-05T15:37:43.339713+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Amani,3,basket trap,kolekole,11.3,335.0,voice,2026-10-05T09:46:29.802937+00:00,2026-10-05T13:51:02.202787+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Amani,2,basket trap,tafi,11.6,310.0,photo,2026-10-05T09:16:37.794127+00:00,2026-10-05T11:03:46.509283+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Rehema,5,basket trap,changu,37.8,360.0,text,2026-10-05T10:12:34.853542+00:00,2026-10-05T11:56:59.371785+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Furaha,3,basket trap,changu,9.4,375.0,document,2026-10-05T07:13:56.777249+00:00,2026-10-05T18:04:36.862555+00:00,True,True
+vipingo,Vipingo,Salim Chende,Bahati,5,handline,changu,21.6,380.0,photo,2026-10-05T09:24:09.058968+00:00,2026-10-06T00:27:43.123237+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Pendo,2,ring net,tafi,4.9,330.0,voice,2026-10-05T08:04:25.107032+00:00,2026-10-05T18:35:45.240722+00:00,True,True
+vipingo,Vipingo,Salim Chende,Bahati,5,ring net,pono,10.1,245.0,text,2026-10-05T08:44:06.221026+00:00,2026-10-05T16:04:49.925085+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Upendo,5,handline,mkundaji,17.9,315.0,document,2026-10-06T08:54:31.193004+00:00,2026-10-06T15:37:41.797123+00:00,True,True
+takaungu,Takaungu,Omari Kahindi,Neema,4,handline,mkundaji,7.1,305.0,text,2026-10-06T08:01:40.795945+00:00,2026-10-06T10:22:19.447538+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Rehema,4,basket trap,kolekole,24.4,355.0,document,2026-10-06T07:46:11.747271+00:00,2026-10-06T14:25:40.821479+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Jasiri,5,basket trap,tafi,9.5,345.0,document,2026-10-06T08:15:33.904500+00:00,2026-10-06T12:00:19.026698+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Rehema,2,basket trap,pono,5.7,280.0,voice,2026-10-06T06:19:16.374147+00:00,2026-10-06T08:56:44.697226+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Baraka,3,handline,kolekole,13.5,390.0,voice,2026-10-06T06:03:45.733738+00:00,2026-10-06T06:32:42.819317+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Furaha,5,handline,mkundaji,16.0,260.0,voice,2026-10-06T09:05:12.612626+00:00,2026-10-06T14:17:44.536835+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Jasiri,2,speargun,tafi,8.4,315.0,text,2026-10-06T10:19:43.961772+00:00,2026-10-06T11:08:43.303780+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Upendo,3,basket trap,ngisi,7.8,290.0,document,2026-10-06T07:03:34.316863+00:00,2026-10-06T20:11:48.945449+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Upendo,4,ring net,pono,14.6,295.0,voice,2026-10-06T09:27:59.917028+00:00,2026-10-06T17:01:06.070123+00:00,True,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Neema,5,ring net,pono,33.6,260.0,document,2026-10-06T09:53:34.497089+00:00,2026-10-06T16:53:00.636565+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Neema,3,speargun,tafi,8.8,310.0,text,2026-10-06T08:33:30.870454+00:00,2026-10-06T11:04:15.213774+00:00,False,True
+vipingo,Vipingo,Salim Chende,Upendo,4,ring net,changu,18.0,395.0,photo,2026-10-06T07:39:25.024131+00:00,2026-10-06T08:17:17.942362+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Neema,2,speargun,pono,4.1,255.0,voice,2026-10-06T07:04:35.366661+00:00,2026-10-06T07:34:44.686826+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Bahati,2,basket trap,mkundaji,7.1,320.0,form,2026-10-06T06:02:53.615710+00:00,2026-10-06T07:34:55.162332+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Bahati,4,gillnet,ngisi,7.0,280.0,form,2026-10-06T06:31:12.903202+00:00,2026-10-06T08:05:11.534402+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Neema,5,handline,kamba,5.2,1850.0,text,2026-10-07T06:04:23.742154+00:00,2026-10-07T06:30:06.670350+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Furaha,2,handline,kamba,2.3,1680.0,voice,2026-10-07T10:14:05.542369+00:00,2026-10-07T21:22:23.704855+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Neema,5,speargun,pweza,18.4,350.0,text,2026-10-07T08:20:22.768117+00:00,2026-10-07T11:03:59.661354+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Pendo,5,speargun,tafi,22.4,370.0,text,2026-10-07T06:03:56.807570+00:00,2026-10-07T08:29:06.968561+00:00,True,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Amani,5,ring net,kolekole,15.6,350.0,photo,2026-10-07T08:13:30.637229+00:00,2026-10-07T11:08:42.543606+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Bahati,2,speargun,changu,10.0,390.0,voice,2026-10-07T10:20:14.350209+00:00,2026-10-07T14:28:05.652153+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Subira,4,ring net,kamba,4.6,1675.0,text,2026-10-07T08:21:14.665085+00:00,2026-10-07T08:59:42.640023+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Imani,2,speargun,tafi,10.6,340.0,voice,2026-10-07T07:52:38.298671+00:00,2026-10-07T08:26:24.157324+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Jasiri,5,basket trap,mkundaji,12.8,275.0,text,2026-10-07T07:56:56.599131+00:00,2026-10-07T10:07:39.103242+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Upendo,4,ring net,pono,12.4,300.0,voice,2026-10-07T06:21:13.998135+00:00,2026-10-07T09:52:47.716638+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Pendo,3,gillnet,tafi,8.6,355.0,voice,2026-10-07T09:59:44.650088+00:00,2026-10-07T22:46:04.241051+00:00,False,True
+vipingo,Vipingo,Salim Chende,Rehema,3,handline,pono,16.6,290.0,text,2026-10-07T08:47:29.559679+00:00,2026-10-07T17:07:47.031442+00:00,True,True
+vipingo,Vipingo,Mwanaisha Ali,Jasiri,3,speargun,pono,13.3,225.0,voice,2026-10-07T08:04:10.035776+00:00,2026-10-07T09:14:57.349652+00:00,True,True
+vipingo,Vipingo,Salim Chende,Baraka,4,basket trap,tafi,17.5,355.0,voice,2026-10-07T08:45:02.362299+00:00,2026-10-07T11:47:59.358487+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Upendo,5,gillnet,pono,6.1,270.0,voice,2026-10-08T10:08:15.805631+00:00,2026-10-08T11:22:51.674951+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Amani,3,basket trap,kamba,3.1,1720.0,voice,2026-10-08T07:38:26.132612+00:00,2026-10-08T08:20:06.083807+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Pendo,4,handline,changu,17.3,370.0,photo,2026-10-08T09:40:16.009474+00:00,2026-10-08T16:37:52.864136+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Baraka,3,handline,kolekole,13.3,370.0,voice,2026-10-08T07:01:14.528551+00:00,2026-10-08T13:01:59.853985+00:00,True,True
+kuruwitu,Kuruwitu,Amina Said,Jasiri,5,handline,kamba,6.2,1855.0,voice,2026-10-08T06:19:49.931651+00:00,2026-10-08T13:38:12.350435+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Neema,4,gillnet,pono,20.2,280.0,voice,2026-10-08T08:24:57.393033+00:00,2026-10-08T10:12:19.842315+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Amani,2,gillnet,changu,8.4,390.0,text,2026-10-08T10:11:26.694420+00:00,2026-10-08T12:11:57.522341+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Amani,4,handline,pweza,9.9,435.0,text,2026-10-08T06:08:03.689674+00:00,2026-10-08T17:04:06.175761+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Imani,4,speargun,mkundaji,20.8,285.0,voice,2026-10-08T08:54:42.266743+00:00,2026-10-08T09:41:53.051343+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Bahati,2,handline,pono,4.9,230.0,document,2026-10-08T06:36:53.748795+00:00,2026-10-08T12:17:35.579936+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Tumaini,3,speargun,pono,7.2,235.0,voice,2026-10-08T10:28:29.017074+00:00,2026-10-08T11:32:43.736620+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Baraka,4,gillnet,pweza,14.9,305.0,voice,2026-10-08T07:23:29.834183+00:00,2026-10-08T12:18:56.144613+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Baraka,4,handline,pono,17.0,295.0,photo,2026-10-08T10:21:35.680946+00:00,2026-10-08T11:45:20.320186+00:00,True,True
+vipingo,Vipingo,Mwanaisha Ali,Upendo,2,handline,pweza,5.4,335.0,text,2026-10-08T10:01:10.255250+00:00,2026-10-08T12:23:57.608164+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Bahati,5,gillnet,tafi,31.5,330.0,voice,2026-10-10T08:17:16.113413+00:00,2026-10-10T09:12:15.470909+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Jasiri,2,ring net,pweza,8.1,445.0,voice,2026-10-10T09:30:57.090730+00:00,2026-10-10T17:01:56.251648+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Jasiri,3,handline,tafi,9.0,340.0,voice,2026-10-10T06:03:26.628074+00:00,2026-10-10T06:32:47.346231+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Furaha,2,ring net,kolekole,12.2,365.0,voice,2026-10-10T06:31:44.864562+00:00,2026-10-10T09:30:45.067243+00:00,True,True
+kuruwitu,Kuruwitu,Halima Bakari,Baraka,4,handline,pweza,16.2,410.0,text,2026-10-10T08:49:00.881259+00:00,2026-10-10T22:46:02.240405+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Rehema,3,gillnet,changu,25.9,375.0,text,2026-10-10T07:44:34.917366+00:00,2026-10-10T15:02:37.818096+00:00,True,True
+kuruwitu,Kuruwitu,Rashid Omar,Tumaini,2,speargun,pono,3.6,265.0,document,2026-10-10T10:04:28.762099+00:00,2026-10-10T13:02:41.431016+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Neema,5,ring net,pono,16.7,295.0,voice,2026-10-10T05:41:35.961848+00:00,2026-10-10T15:37:06.678331+00:00,True,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Amani,3,handline,pweza,11.2,305.0,text,2026-10-10T09:45:06.205798+00:00,2026-10-10T15:18:02.087720+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Rehema,2,speargun,mkundaji,1.8,290.0,text,2026-10-10T08:47:51.101724+00:00,2026-10-10T20:23:35.897368+00:00,False,True
+vipingo,Vipingo,Salim Chende,Upendo,3,gillnet,tafi,6.4,390.0,voice,2026-10-10T05:33:21.771872+00:00,2026-10-10T15:30:14.508520+00:00,False,True
+vipingo,Vipingo,Salim Chende,Tumaini,4,gillnet,changu,24.8,400.0,document,2026-10-10T05:33:30.685977+00:00,2026-10-10T11:24:45.004180+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Bahati,5,gillnet,pono,17.2,230.0,photo,2026-10-10T08:29:58.178258+00:00,2026-10-10T16:54:17.693349+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Furaha,4,ring net,pweza,10.5,345.0,text,2026-10-10T09:45:20.654198+00:00,2026-10-10T18:22:45.274895+00:00,False,True
+vipingo,Vipingo,Salim Chende,Bahati,5,speargun,changu,19.2,385.0,photo,2026-10-10T08:27:19.049127+00:00,2026-10-10T18:23:12.479251+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Imani,5,speargun,changu,19.9,340.0,document,2026-10-11T07:26:37.865859+00:00,2026-10-11T15:51:37.126644+00:00,True,True
+takaungu,Takaungu,Riziki Mwamba,Bahati,5,gillnet,kolekole,22.6,360.0,text,2026-10-11T05:38:55.152905+00:00,2026-10-11T06:30:04.899150+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Jasiri,3,speargun,kamba,2.2,1560.0,voice,2026-10-11T06:11:02.338524+00:00,2026-10-11T06:37:00.822655+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Imani,5,handline,ngisi,15.1,330.0,text,2026-10-11T09:37:04.695826+00:00,2026-10-11T15:08:17.408443+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Baraka,2,handline,kamba,1.7,1480.0,voice,2026-10-11T06:07:05.736160+00:00,2026-10-11T08:31:14.597486+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Amani,2,handline,ngisi,2.3,350.0,photo,2026-10-11T05:40:29.966517+00:00,2026-10-11T16:34:59.643994+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Neema,4,speargun,tafi,11.1,360.0,voice,2026-10-11T09:09:40.873907+00:00,2026-10-11T09:50:53.248397+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Subira,3,handline,pono,16.1,270.0,text,2026-10-11T08:07:53.899027+00:00,2026-10-11T17:12:49.505520+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Baraka,3,speargun,pono,10.9,285.0,text,2026-10-11T10:06:02.794766+00:00,2026-10-11T12:42:56.710881+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Imani,5,gillnet,pono,26.0,225.0,text,2026-10-11T06:00:15.608300+00:00,2026-10-11T10:36:10.390558+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Subira,4,basket trap,kamba,2.9,1875.0,form,2026-10-11T10:26:43.058185+00:00,2026-10-11T11:53:41.896605+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Subira,4,speargun,changu,28.9,390.0,text,2026-10-11T07:24:58.747571+00:00,2026-10-11T16:58:57.829456+00:00,False,True
+vipingo,Vipingo,Salim Chende,Jasiri,5,basket trap,kolekole,19.0,385.0,voice,2026-10-11T09:55:50.038529+00:00,2026-10-11T10:22:09.429281+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Pendo,5,basket trap,pweza,8.9,450.0,document,2026-10-11T08:56:27.937986+00:00,2026-10-11T14:42:14.428764+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Subira,5,basket trap,pweza,6.7,390.0,document,2026-10-11T07:37:25.720396+00:00,2026-10-11T22:08:12.484914+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Jasiri,2,ring net,changu,5.9,355.0,voice,2026-10-11T07:23:19.534261+00:00,2026-10-11T09:59:08.763187+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Jasiri,5,speargun,changu,21.9,375.0,voice,2026-10-12T07:20:05.656365+00:00,2026-10-12T08:32:42.370136+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Jasiri,5,ring net,tafi,24.4,370.0,voice,2026-10-12T08:24:49.607038+00:00,2026-10-12T13:14:48.512987+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Upendo,5,ring net,pono,5.0,240.0,text,2026-10-12T07:13:58.965270+00:00,2026-10-12T09:26:35.426772+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Jasiri,2,speargun,pono,3.6,280.0,document,2026-10-12T05:49:51.870116+00:00,2026-10-12T17:31:08.971533+00:00,True,True
+takaungu,Takaungu,Riziki Mwamba,Amani,3,ring net,pono,4.1,245.0,photo,2026-10-12T08:11:13.464338+00:00,2026-10-12T10:19:02.425486+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Amani,3,speargun,mkundaji,6.4,265.0,voice,2026-10-12T07:10:25.867073+00:00,2026-10-12T16:24:33.530146+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Amani,4,handline,pweza,13.6,365.0,text,2026-10-12T10:10:07.525809+00:00,2026-10-12T16:10:04.904096+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Upendo,3,handline,pono,11.6,240.0,voice,2026-10-12T07:45:52.059074+00:00,2026-10-12T09:50:42.765347+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Bahati,3,ring net,changu,7.9,385.0,text,2026-10-12T10:14:28.677774+00:00,2026-10-12T13:29:06.886614+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Amani,2,handline,changu,5.8,335.0,voice,2026-10-12T06:20:36.034805+00:00,2026-10-12T15:54:49.795054+00:00,False,True
+vipingo,Vipingo,Salim Chende,Pendo,4,ring net,changu,18.4,405.0,photo,2026-10-12T10:24:48.866697+00:00,2026-10-12T15:15:24.876528+00:00,False,True
+vipingo,Vipingo,Salim Chende,Bahati,5,speargun,tafi,27.8,310.0,voice,2026-10-12T07:02:22.114890+00:00,2026-10-12T12:31:07.213723+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Bahati,3,basket trap,tafi,10.3,350.0,document,2026-10-12T09:08:11.937033+00:00,2026-10-12T11:39:59.747607+00:00,False,True
+vipingo,Vipingo,Salim Chende,Imani,2,basket trap,tafi,7.4,315.0,voice,2026-10-12T07:24:10.529662+00:00,2026-10-12T07:56:20.265177+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Rehema,4,basket trap,pono,21.9,265.0,voice,2026-10-12T09:44:12.137016+00:00,2026-10-12T10:09:40.162390+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Imani,2,basket trap,mkundaji,8.0,250.0,form,2026-10-13T06:23:55.714612+00:00,2026-10-13T06:58:11.147507+00:00,True,True
+takaungu,Takaungu,Fatuma Juma,Bahati,4,basket trap,tafi,13.7,345.0,voice,2026-10-13T08:05:23.503237+00:00,2026-10-13T08:32:20.840606+00:00,True,True
+takaungu,Takaungu,Riziki Mwamba,Tumaini,5,handline,tafi,22.6,325.0,document,2026-10-13T05:43:51.563256+00:00,2026-10-13T10:35:05.731924+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Pendo,2,handline,tafi,5.0,310.0,voice,2026-10-13T07:41:47.371939+00:00,2026-10-13T11:48:19.788382+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Amani,5,speargun,changu,15.5,415.0,form,2026-10-13T08:41:32.117261+00:00,2026-10-13T15:14:31.452522+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Jasiri,2,handline,pweza,12.5,305.0,voice,2026-10-13T05:42:48.912302+00:00,2026-10-13T12:45:33.214040+00:00,True,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Bahati,2,speargun,pweza,4.3,335.0,document,2026-10-13T10:10:32.448784+00:00,2026-10-13T13:00:04.524354+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Imani,5,ring net,tafi,12.3,385.0,voice,2026-10-13T07:47:34.311762+00:00,2026-10-13T12:45:16.796732+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Pendo,5,speargun,pono,13.3,255.0,voice,2026-10-13T08:41:33.396519+00:00,2026-10-13T12:46:12.698772+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Jasiri,5,ring net,changu,26.6,400.0,text,2026-10-13T06:42:39.679111+00:00,2026-10-13T08:13:19.634657+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Tumaini,4,handline,pweza,8.1,390.0,voice,2026-10-13T05:41:33.543158+00:00,2026-10-13T09:00:01.962397+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Jasiri,4,gillnet,pono,12.5,250.0,document,2026-10-13T06:52:47.680669+00:00,2026-10-13T17:20:30.561717+00:00,True,True
+vipingo,Vipingo,Salim Chende,Pendo,3,ring net,kolekole,19.4,385.0,voice,2026-10-13T10:24:51.335601+00:00,2026-10-13T11:23:20.985453+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Baraka,4,speargun,pono,14.1,290.0,voice,2026-10-13T10:13:56.327727+00:00,2026-10-13T20:26:48.718516+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Rehema,4,handline,changu,15.6,410.0,text,2026-10-13T10:14:16.391241+00:00,2026-10-13T14:36:44.502803+00:00,False,True
+vipingo,Vipingo,Salim Chende,Tumaini,4,speargun,pono,18.4,220.0,photo,2026-10-13T10:04:06.535880+00:00,2026-10-13T16:40:07.820850+00:00,True,True
+vipingo,Vipingo,Bakari Kombo,Amani,5,speargun,mkundaji,18.3,255.0,form,2026-10-13T07:07:06.118049+00:00,2026-10-13T08:04:02.773295+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Baraka,5,gillnet,pono,9.8,290.0,text,2026-10-14T10:13:42.385422+00:00,2026-10-14T15:00:42.455012+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Tumaini,3,speargun,tafi,16.7,365.0,voice,2026-10-14T07:23:28.000121+00:00,2026-10-14T07:58:35.965357+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Tumaini,3,handline,mkundaji,7.0,295.0,form,2026-10-14T06:51:38.320624+00:00,2026-10-14T07:30:43.726912+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Furaha,2,speargun,kolekole,8.6,330.0,voice,2026-10-14T07:04:55.192902+00:00,2026-10-14T07:29:00.444217+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Tumaini,5,speargun,pono,9.3,230.0,document,2026-10-14T06:27:21.250870+00:00,2026-10-14T07:25:12.972527+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Rehema,3,handline,ngisi,7.6,335.0,text,2026-10-14T05:30:29.770376+00:00,2026-10-14T11:52:33.209892+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Amani,2,gillnet,ngisi,2.2,290.0,photo,2026-10-14T06:06:16.288595+00:00,2026-10-14T13:10:38.063942+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Bahati,2,handline,mkundaji,5.1,310.0,voice,2026-10-14T06:29:30.646158+00:00,2026-10-14T17:45:51.337645+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Neema,2,speargun,kamba,3.5,1530.0,document,2026-10-14T09:18:24.938044+00:00,2026-10-14T13:24:47.160086+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Tumaini,5,handline,changu,19.8,375.0,voice,2026-10-14T10:11:12.453422+00:00,2026-10-14T14:16:49.538449+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Jasiri,5,speargun,tafi,19.7,370.0,text,2026-10-14T08:00:51.584070+00:00,2026-10-14T14:13:49.988685+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Upendo,5,speargun,ngisi,8.1,350.0,text,2026-10-14T09:08:06.789869+00:00,2026-10-14T11:31:53.301628+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Baraka,3,basket trap,kolekole,7.1,395.0,text,2026-10-14T05:50:22.845559+00:00,2026-10-14T14:56:04.861633+00:00,True,True
+vipingo,Vipingo,Mwanaisha Ali,Bahati,3,basket trap,pweza,8.6,380.0,text,2026-10-14T09:22:25.571587+00:00,2026-10-14T19:51:56.314112+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Pendo,5,basket trap,changu,19.1,405.0,photo,2026-10-14T06:08:08.655401+00:00,2026-10-14T09:46:43.507145+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Rehema,4,ring net,pweza,7.8,410.0,voice,2026-10-14T08:55:35.633849+00:00,2026-10-14T12:17:51.248494+00:00,False,True
+vipingo,Vipingo,Salim Chende,Amani,2,ring net,tafi,4.9,315.0,voice,2026-10-14T06:01:32.895201+00:00,2026-10-14T14:43:14.749039+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Subira,3,handline,kamba,2.0,1915.0,text,2026-10-15T10:16:17.975554+00:00,2026-10-15T13:25:06.855971+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Neema,2,gillnet,mkundaji,2.9,295.0,text,2026-10-15T06:27:08.652850+00:00,2026-10-15T12:54:36.985838+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Pendo,5,speargun,tafi,13.0,345.0,form,2026-10-15T06:38:45.108369+00:00,2026-10-15T07:57:40.398293+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Pendo,2,basket trap,pweza,5.6,335.0,voice,2026-10-15T07:07:52.872904+00:00,2026-10-15T20:41:22.803074+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Baraka,5,speargun,mkundaji,12.2,310.0,voice,2026-10-15T06:53:53.688788+00:00,2026-10-15T10:32:57.911386+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Pendo,5,basket trap,kolekole,13.5,365.0,text,2026-10-15T08:23:24.897525+00:00,2026-10-15T11:19:07.478742+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Tumaini,3,gillnet,kolekole,22.6,340.0,voice,2026-10-15T09:03:04.922188+00:00,2026-10-15T17:40:04.312575+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Amani,5,ring net,kamba,3.5,1855.0,photo,2026-10-15T10:24:55.698420+00:00,2026-10-15T18:33:57.446666+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Subira,3,speargun,pono,8.5,255.0,form,2026-10-15T08:03:40.947893+00:00,2026-10-15T08:30:47.215934+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Amani,5,ring net,ngisi,10.7,330.0,text,2026-10-15T06:36:24.734153+00:00,2026-10-15T09:59:04.120157+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Upendo,5,handline,pweza,11.0,340.0,photo,2026-10-15T05:44:40.922237+00:00,2026-10-15T07:31:01.522776+00:00,True,True
+vipingo,Vipingo,Zawadi Hamisi,Jasiri,5,ring net,kolekole,24.0,380.0,form,2026-10-15T05:54:51.026294+00:00,2026-10-15T07:02:22.301023+00:00,True,True
+vipingo,Vipingo,Salim Chende,Bahati,4,basket trap,mkundaji,6.4,310.0,document,2026-10-15T09:27:19.406557+00:00,2026-10-15T10:13:03.740471+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Bahati,3,ring net,tafi,15.7,330.0,voice,2026-10-15T10:29:46.821990+00:00,2026-10-15T18:27:26.872258+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Neema,4,handline,pweza,24.1,430.0,text,2026-10-16T10:23:33.535182+00:00,2026-10-16T21:51:34.149420+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Jasiri,2,speargun,tafi,8.3,395.0,text,2026-10-16T07:55:43.627156+00:00,2026-10-16T12:50:38.377122+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Tumaini,4,speargun,tafi,12.5,325.0,voice,2026-10-16T07:27:07.980311+00:00,2026-10-16T08:35:04.784744+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Bahati,3,ring net,kolekole,11.0,390.0,voice,2026-10-16T06:57:38.773493+00:00,2026-10-16T07:34:11.687650+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Furaha,3,speargun,tafi,20.6,365.0,text,2026-10-16T07:30:07.753212+00:00,2026-10-16T13:49:15.032750+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Tumaini,5,speargun,mkundaji,10.8,260.0,form,2026-10-16T08:45:07.659528+00:00,2026-10-16T16:42:13.834476+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Subira,2,basket trap,kolekole,14.1,365.0,document,2026-10-16T08:56:37.421729+00:00,2026-10-16T14:30:04.567885+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Baraka,3,speargun,pweza,16.3,400.0,text,2026-10-16T10:03:47.007343+00:00,2026-10-16T23:09:36.314579+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Rehema,2,gillnet,changu,5.3,335.0,text,2026-10-16T06:07:18.597421+00:00,2026-10-16T09:49:21.571904+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Upendo,2,speargun,pono,5.7,255.0,photo,2026-10-16T05:50:27.681324+00:00,2026-10-16T14:26:47.087181+00:00,True,True
+vipingo,Vipingo,Mwanaisha Ali,Jasiri,5,handline,pono,10.3,260.0,photo,2026-10-16T06:18:27.315292+00:00,2026-10-16T10:44:16.276156+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Tumaini,2,handline,tafi,6.8,375.0,voice,2026-10-16T07:30:15.332433+00:00,2026-10-16T12:36:03.681854+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Rehema,5,gillnet,pono,17.2,255.0,text,2026-10-16T07:43:13.235450+00:00,2026-10-16T11:36:30.993184+00:00,False,True
+vipingo,Vipingo,Salim Chende,Baraka,3,ring net,tafi,16.0,360.0,photo,2026-10-16T06:35:03.366059+00:00,2026-10-16T08:58:34.614623+00:00,False,True
+vipingo,Vipingo,Salim Chende,Imani,5,speargun,changu,12.2,370.0,document,2026-10-16T06:59:37.498759+00:00,2026-10-16T07:45:26.231772+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Tumaini,2,handline,kamba,2.3,1445.0,voice,2026-10-17T08:17:14.972582+00:00,2026-10-17T14:34:26.272622+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Pendo,3,handline,pono,2.4,225.0,text,2026-10-17T08:13:57.536105+00:00,2026-10-17T17:50:41.920955+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Furaha,5,ring net,tafi,15.8,330.0,text,2026-10-17T06:48:40.413993+00:00,2026-10-17T20:26:22.086785+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Amani,4,speargun,mkundaji,9.5,305.0,photo,2026-10-17T09:40:10.042899+00:00,2026-10-17T10:44:20.422195+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Bahati,4,ring net,pono,2.6,290.0,text,2026-10-17T08:09:21.072782+00:00,2026-10-17T20:49:43.139800+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Baraka,2,ring net,mkundaji,4.6,250.0,voice,2026-10-17T05:39:39.706029+00:00,2026-10-17T08:05:04.347555+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Imani,5,gillnet,tafi,17.8,360.0,form,2026-10-17T05:47:42.758810+00:00,2026-10-17T10:41:02.929374+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Pendo,5,basket trap,pweza,13.8,445.0,form,2026-10-17T06:40:58.944432+00:00,2026-10-17T10:57:56.707123+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Furaha,2,basket trap,pweza,5.2,400.0,photo,2026-10-17T06:22:17.332384+00:00,2026-10-17T17:08:43.286942+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Bahati,4,ring net,pweza,7.4,330.0,text,2026-10-17T10:00:41.782199+00:00,2026-10-17T10:47:20.401695+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Imani,2,handline,changu,8.3,355.0,voice,2026-10-17T06:33:45.201140+00:00,2026-10-17T12:57:11.986605+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Jasiri,2,handline,tafi,10.2,400.0,photo,2026-10-17T07:59:31.889298+00:00,2026-10-17T10:32:45.936841+00:00,True,True
+vipingo,Vipingo,Mwanaisha Ali,Baraka,4,basket trap,pono,8.5,230.0,voice,2026-10-17T08:23:39.060856+00:00,2026-10-17T11:35:25.313506+00:00,False,True
+vipingo,Vipingo,Salim Chende,Baraka,4,ring net,pono,24.0,260.0,voice,2026-10-17T09:19:56.388720+00:00,2026-10-17T09:47:55.923720+00:00,False,True
+vipingo,Vipingo,Salim Chende,Bahati,5,basket trap,kamba,4.1,1550.0,form,2026-10-17T08:40:27.153642+00:00,2026-10-17T11:32:52.873837+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Bahati,4,handline,mkundaji,15.5,310.0,voice,2026-10-18T10:23:18.900685+00:00,2026-10-18T16:48:36.091750+00:00,True,True
+takaungu,Takaungu,Riziki Mwamba,Amani,4,gillnet,pweza,7.3,380.0,text,2026-10-18T09:43:23.113087+00:00,2026-10-19T00:52:33.057404+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Jasiri,2,handline,ngisi,3.8,285.0,voice,2026-10-18T05:59:52.664632+00:00,2026-10-18T16:06:16.494171+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Bahati,3,speargun,changu,10.9,385.0,document,2026-10-18T07:58:15.427742+00:00,2026-10-18T14:28:44.859838+00:00,True,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Bahati,4,speargun,pweza,10.3,445.0,voice,2026-10-18T10:16:01.299659+00:00,2026-10-18T18:31:39.162954+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Bahati,3,handline,kolekole,11.8,350.0,voice,2026-10-18T07:59:18.672496+00:00,2026-10-18T12:21:57.738950+00:00,True,True
+kuruwitu,Kuruwitu,Rashid Omar,Tumaini,4,basket trap,ngisi,8.6,280.0,document,2026-10-18T05:59:52.069385+00:00,2026-10-18T13:04:42.438311+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Tumaini,3,basket trap,pono,10.9,220.0,voice,2026-10-18T05:48:40.778409+00:00,2026-10-18T07:33:38.611946+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Bahati,5,handline,tafi,24.2,385.0,voice,2026-10-18T10:06:41.012258+00:00,2026-10-19T00:25:48.151537+00:00,False,True
+vipingo,Vipingo,Salim Chende,Bahati,5,handline,pweza,15.2,320.0,document,2026-10-18T09:51:16.000213+00:00,2026-10-18T10:29:36.727399+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Tumaini,2,handline,changu,5.6,390.0,form,2026-10-18T08:12:55.727319+00:00,2026-10-18T09:33:32.554689+00:00,False,True
+vipingo,Vipingo,Salim Chende,Upendo,5,handline,kamba,5.3,1910.0,text,2026-10-18T06:46:11.754321+00:00,2026-10-18T10:53:50.091045+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Furaha,4,ring net,tafi,19.0,315.0,voice,2026-10-18T05:42:47.020182+00:00,2026-10-18T08:26:31.080337+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Imani,5,speargun,changu,26.8,345.0,voice,2026-10-19T07:24:14.446781+00:00,2026-10-19T15:40:49.442278+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Tumaini,3,gillnet,pono,2.7,300.0,voice,2026-10-19T08:49:07.287371+00:00,2026-10-19T15:58:13.794982+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Furaha,3,gillnet,kamba,4.2,1740.0,photo,2026-10-19T07:20:41.775752+00:00,2026-10-19T12:13:29.961830+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Jasiri,3,speargun,pono,2.5,235.0,voice,2026-10-19T07:15:00.939289+00:00,2026-10-19T09:20:31.387858+00:00,False,True
+takaungu,Takaungu,Omari Kahindi,Furaha,5,basket trap,pweza,9.3,315.0,voice,2026-10-19T09:45:36.635387+00:00,2026-10-19T13:08:22.130700+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Rehema,5,basket trap,changu,30.6,405.0,voice,2026-10-19T08:01:08.558308+00:00,2026-10-20T00:13:42.648948+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Pendo,3,speargun,changu,20.7,410.0,text,2026-10-19T07:33:51.630910+00:00,2026-10-19T16:01:29.658869+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Subira,3,ring net,pono,17.7,285.0,form,2026-10-19T07:27:45.014624+00:00,2026-10-19T08:57:20.564484+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Furaha,4,ring net,pweza,7.8,355.0,voice,2026-10-19T06:06:39.072205+00:00,2026-10-19T06:58:59.351357+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Pendo,3,ring net,kamba,1.8,1950.0,voice,2026-10-19T06:53:18.242972+00:00,2026-10-19T10:20:21.409656+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Baraka,4,speargun,pono,15.0,245.0,text,2026-10-19T09:07:22.431475+00:00,2026-10-19T18:55:59.357918+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Bahati,4,ring net,kolekole,20.3,330.0,text,2026-10-19T06:46:21.685033+00:00,2026-10-19T18:10:44.017403+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Furaha,2,basket trap,tafi,10.8,395.0,text,2026-10-19T08:17:39.226508+00:00,2026-10-19T08:45:52.565697+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Furaha,3,gillnet,changu,13.3,410.0,text,2026-10-19T08:14:08.747554+00:00,2026-10-19T18:30:24.492867+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Tumaini,5,ring net,ngisi,14.2,325.0,text,2026-10-20T10:17:43.634481+00:00,2026-10-20T17:18:32.133909+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Jasiri,4,handline,pono,2.4,245.0,document,2026-10-20T07:24:12.430942+00:00,2026-10-20T09:58:09.892788+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Amani,2,speargun,kolekole,4.8,395.0,text,2026-10-20T07:10:28.658359+00:00,2026-10-20T10:25:09.065396+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Rehema,5,handline,tafi,14.0,400.0,document,2026-10-20T09:50:26.880285+00:00,2026-10-20T15:59:15.462117+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Furaha,4,ring net,pweza,22.8,420.0,voice,2026-10-20T06:59:38.394108+00:00,2026-10-20T11:57:12.069885+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Tumaini,3,basket trap,mkundaji,10.5,270.0,voice,2026-10-20T10:00:34.345248+00:00,2026-10-20T20:00:50.070284+00:00,True,True
+kuruwitu,Kuruwitu,Rashid Omar,Furaha,5,handline,kamba,6.7,1965.0,form,2026-10-20T06:21:04.448217+00:00,2026-10-20T14:00:57.508855+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Furaha,3,basket trap,ngisi,4.8,315.0,form,2026-10-20T09:28:49.910832+00:00,2026-10-20T16:23:45.025531+00:00,True,True
+kuruwitu,Kuruwitu,Halima Bakari,Furaha,5,gillnet,kolekole,18.0,350.0,voice,2026-10-20T05:46:30.525740+00:00,2026-10-20T06:35:47.732933+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Imani,4,ring net,mkundaji,5.2,250.0,voice,2026-10-20T07:46:39.744080+00:00,2026-10-20T11:49:00.259133+00:00,False,True
+vipingo,Vipingo,Zawadi Hamisi,Amani,4,ring net,changu,26.5,355.0,voice,2026-10-20T08:51:50.955548+00:00,2026-10-20T20:04:01.821071+00:00,False,True
+vipingo,Vipingo,Salim Chende,Baraka,5,basket trap,tafi,17.0,365.0,document,2026-10-20T08:06:24.856833+00:00,2026-10-20T15:31:44.403886+00:00,False,True
+vipingo,Vipingo,Salim Chende,Pendo,3,speargun,pono,9.3,290.0,text,2026-10-20T07:14:35.710202+00:00,2026-10-20T10:19:16.023964+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Baraka,2,handline,changu,6.5,415.0,document,2026-10-20T09:30:11.946481+00:00,2026-10-20T11:07:58.384009+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Pendo,2,ring net,pweza,7.4,355.0,text,2026-10-20T06:32:10.795767+00:00,2026-10-20T21:28:46.614526+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Pendo,4,ring net,tafi,12.0,345.0,voice,2026-10-20T09:36:21.757150+00:00,2026-10-20T11:06:54.825263+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Bahati,3,gillnet,pono,3.8,240.0,document,2026-10-21T07:19:09.124064+00:00,2026-10-21T12:17:10.702179+00:00,False,True
+takaungu,Takaungu,Hamisi Karisa,Jasiri,3,speargun,mkundaji,6.1,285.0,voice,2026-10-21T09:49:05.478686+00:00,2026-10-21T10:38:59.247312+00:00,False,True
+takaungu,Takaungu,Fatuma Juma,Neema,4,handline,pweza,7.3,420.0,voice,2026-10-21T07:01:57.707046+00:00,2026-10-21T11:48:11.529645+00:00,False,True
+takaungu,Takaungu,Riziki Mwamba,Subira,4,handline,tafi,16.0,345.0,text,2026-10-21T08:34:23.908034+00:00,2026-10-21T09:36:56.741619+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Furaha,3,basket trap,pono,4.6,295.0,text,2026-10-21T06:52:55.760877+00:00,2026-10-21T14:47:46.648831+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Jasiri,4,speargun,pono,35.2,270.0,voice,2026-10-21T07:00:11.056055+00:00,2026-10-21T11:36:42.307073+00:00,False,True
+kuruwitu,Kuruwitu,Amina Said,Imani,2,handline,mkundaji,4.1,310.0,form,2026-10-21T09:44:30.319094+00:00,2026-10-21T20:49:39.294759+00:00,False,True
+kuruwitu,Kuruwitu,Rashid Omar,Subira,5,gillnet,tafi,14.5,380.0,photo,2026-10-21T05:51:42.821653+00:00,2026-10-21T13:42:12.563919+00:00,False,True
+kuruwitu,Kuruwitu,Juma Mwinyi,Baraka,3,speargun,changu,15.3,340.0,photo,2026-10-21T05:50:18.109296+00:00,2026-10-21T06:51:36.924982+00:00,False,True
+kuruwitu,Kuruwitu,Halima Bakari,Jasiri,2,ring net,tafi,9.7,315.0,text,2026-10-21T08:56:27.519398+00:00,2026-10-21T16:47:34.332957+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Amani,4,handline,ngisi,12.5,285.0,text,2026-10-21T06:27:30.523992+00:00,2026-10-21T11:00:13.047270+00:00,False,True
+vipingo,Vipingo,Bakari Kombo,Imani,3,ring net,pono,17.3,285.0,document,2026-10-21T07:14:53.857109+00:00,2026-10-21T08:52:09.789211+00:00,False,True
+vipingo,Vipingo,Mwanaisha Ali,Tumaini,5,handline,ngisi,9.5,340.0,photo,2026-10-21T06:21:36.447705+00:00,2026-10-21T19:19:46.065711+00:00,True,True
+vipingo,Vipingo,Zawadi Hamisi,Bahati,2,handline,kolekole,9.3,390.0,voice,2026-10-21T07:06:53.899696+00:00,2026-10-21T11:31:43.979001+00:00,True,True
+vipingo,Vipingo,Mwanaisha Ali,Neema,2,basket trap,pweza,7.7,335.0,form,2026-10-21T07:45:22.002771+00:00,2026-10-21T09:34:15.112109+00:00,True,True

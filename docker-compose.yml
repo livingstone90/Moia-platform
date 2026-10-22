@@ -1,0 +1,47 @@
+# docker compose up --build      -> API http://localhost:8000/docs, dashboard http://localhost:8501
+# docker compose --profile ai up  -> also starts Ollama for open-source LLM / vision models
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: ledger
+      POSTGRES_PASSWORD: ledger
+      POSTGRES_DB: ledger
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ledger"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://ledger:ledger@db:5432/ledger
+      LEDGER_MEDIA_DIR: /app/media
+      LEDGER_LLM_BASE_URL: ${LEDGER_LLM_BASE_URL:-http://ollama:11434/v1}
+    volumes: [media:/app/media]
+    ports: ["8000:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+
+  dashboard:
+    build: .
+    command: ["streamlit", "run", "dashboard/app.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    environment:
+      LEDGER_API_URL: http://api:8000
+    ports: ["8501:8501"]
+    depends_on: [api]
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ai"]
+    volumes: [ollama:/root/.ollama]
+    ports: ["11434:11434"]
+
+volumes:
+  pgdata:
+  media:
+  ollama:

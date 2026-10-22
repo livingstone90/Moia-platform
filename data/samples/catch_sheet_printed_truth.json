@@ -1,0 +1,83 @@
+{
+  "description": "Typed catch sheet (synthetic). Answer key for OCR evaluation.",
+  "image": "catch_sheet_printed.png",
+  "expected_records": [
+    {
+      "row": 1,
+      "date": "14/10/26",
+      "landing_site": "Takaungu",
+      "vessel": "Upendo",
+      "crew": 4,
+      "gear": "gillnet",
+      "species_local": "pweza",
+      "weight_kg": 7.0,
+      "price_kes_per_kg": 400
+    },
+    {
+      "row": 2,
+      "date": "14/10/26",
+      "landing_site": "Takaungu",
+      "vessel": "Neema",
+      "crew": 2,
+      "gear": "handline",
+      "species_local": "changu",
+      "weight_kg": 11.5,
+      "price_kes_per_kg": 360
+    },
+    {
+      "row": 3,
+      "date": "14/10/26",
+      "landing_site": "Takaungu",
+      "vessel": "Subira",
+      "crew": 3,
+      "gear": "basket trap",
+      "species_local": "tafi",
+      "weight_kg": 12.0,
+      "price_kes_per_kg": 320
+    },
+    {
+      "row": 3,
+      "date": "14/10/26",
+      "landing_site": "Takaungu",
+      "vessel": "Subira",
+      "crew": 3,
+      "gear": "basket trap",
+      "species_local": "pono",
+      "weight_kg": 6.0,
+      "price_kes_per_kg": 250
+    },
+    {
+      "row": 4,
+      "date": "15/10/26",
+      "landing_site": "Takaungu",
+      "vessel": "Amani",
+      "crew": 5,
+      "gear": "ring net",
+      "species_local": "kolekole",
+      "weight_kg": 22.0,
+      "price_kes_per_kg": 350
+    },
+    {
+      "row": 5,
+      "date": "15/10/26",
+      "landing_site": "Takaungu",
+      "vessel": "Furaha",
+      "crew": 2,
+      "gear": "speargun",
+      "species_local": "pono",
+      "weight_kg": 4.5,
+      "price_kes_per_kg": 240
+    },
+    {
+      "row": 6,
+      "date": "15/10/26",
+      "landing_site": "Takaungu",
+      "vessel": "Imani",
+      "crew": 3,
+      "gear": "handline",
+      "species_local": "kamba",
+      "weight_kg": 2.0,
+      "price_kes_per_kg": 1850
+    }
+  ]
+}

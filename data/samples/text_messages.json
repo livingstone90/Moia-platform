@@ -1,0 +1,10 @@
+[
+  {"id": "t1", "text": "Vipingo, boat Tumaini, 3 crew, handline. Kolekole 8kg @ 350/kg",
+   "expected": [{"landing_site": "Vipingo", "vessel": "Tumaini", "crew": 3, "gear": "handline", "species_local": "kolekole", "weight_kg": 8, "price_kes_per_kg": 350}]},
+  {"id": "t2", "text": "Kamba 2.5 kilo bei 1800, Kuruwitu, mashua Imani",
+   "expected": [{"landing_site": "Kuruwitu", "vessel": "Imani", "crew": null, "gear": null, "species_local": "kamba", "weight_kg": 2.5, "price_kes_per_kg": 1800}],
+   "purpose": "Crew is missing, so validation should flag it."},
+  {"id": "t3", "text": "Takaungu leo: Furaha, wavuvi 2, bunduki. Pono kilo 4, bei 900",
+   "expected": [{"landing_site": "Takaungu", "vessel": "Furaha", "crew": 2, "gear": "speargun", "species_local": "pono", "weight_kg": 4, "price_kes_per_kg": 900}],
+   "purpose": "Price is far above the usual parrotfish range, so validation should flag it."}
+]

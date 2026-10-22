@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moai-catch-ledger"
+version = "0.2.0"
+description = "AI-assisted catch recording, OCR and analytics for Kilifi Beach Management Units"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "python-multipart>=0.0.9",
+  "pydantic>=2.6",
+  "sqlalchemy>=2.0",
+  "httpx>=0.27",
+  "pandas>=2.0",
+  "numpy>=1.26",
+  "pillow>=10",
+  "pytesseract>=0.3.10",
+]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.50", "plotly>=5.24"]
+speech = ["faster-whisper>=1.0"]
+postgres = ["psycopg[binary]>=3.1"]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[tool.setuptools.packages.find]
+include = ["ledger*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 140
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E702", "E501"]   # long prompt strings are clearer unwrapped
