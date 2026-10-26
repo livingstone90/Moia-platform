@@ -57,6 +57,10 @@ def test_photo_without_vision_model(client):
         r = client.post("/reports/photo", data={"collector": "Fatuma Juma", "bmu": "takaungu"},
                         files={"image": ("fish.png", f, "image/png")}).json()
     assert r["drafts"][0]["flags"]["species_local"]
+    media = client.get(f"/reports/{r['report_id']}/media")
+    assert media.status_code == 200 and media.headers["content-type"] == "image/png"
+    assert client.get("/drafts/pending").json()[0]["has_media"]
+    assert client.get("/reports/9999/media").status_code == 404
 
 
 def test_form_record_flags_then_confirm(client):
@@ -77,3 +81,12 @@ def test_seeded_dashboard_summary_export(tmp_path):
         assert c.get("/export.csv").text.startswith("landed_at")
         bt = c.get("/forecast/backtest", params={"bmu": "takaungu", "species": "pono"}).json()
         assert bt["result"]["baseline"]["mae"] is not None
+
+
+def test_fishbase_reference(client):
+    fb = client.get("/reference").json()["fishbase"]
+    assert fb["tafi"]["scientific"] == "Siganus sutor" and fb["tafi"]["photo"]["url"].startswith("https://www.fishbase.se/")
+    assert fb["pweza"]["db"] == "SeaLifeBase"
+    group = client.get("/reference/fishbase/changu").json()["species"]
+    assert len(group) > 1 and all(s["genus"] == "Lethrinus" for s in group)
+    assert client.get("/reference/fishbase/nope").status_code == 404

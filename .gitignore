@@ -9,3 +9,4 @@ venv/
 *.db
 media/
 .DS_Store
+data/fishbase_cache/

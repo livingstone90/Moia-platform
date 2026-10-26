@@ -36,6 +36,11 @@ def get_text(path: str, **params) -> str:
         return _check(c.get(path, params=params)).text
 
 
+def get_bytes(path: str) -> bytes:
+    with _client() as c:
+        return _check(c.get(path)).content
+
+
 def post_json(path: str, body: dict, timeout: float = 180):
     with _client(timeout) as c:
         return _check(c.post(path, json=body)).json()

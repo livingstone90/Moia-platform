@@ -156,6 +156,6 @@ def record_with_audit(s: Session, record_id: int) -> dict | None:
         d = s.get(Draft, r.draft_id)
         rep = s.get(Report, d.report_id)
         out["draft"] = d.data
-        out["source_report"] = {"kind": rep.kind, "text": rep.text, "engine": rep.engine, "media_path": rep.media_path}
+        out["source_report"] = {"id": rep.id, "kind": rep.kind, "text": rep.text, "engine": rep.engine, "media_path": rep.media_path}
     out["audit"] = [{"event": e.event, "entity": e.entity, "detail": e.detail, "at": _aware(e.at).isoformat()} for e in events]
     return out

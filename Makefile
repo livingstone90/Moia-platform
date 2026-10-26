@@ -1,4 +1,4 @@
-.PHONY: install api dashboard test eval seed docker
+.PHONY: install api dashboard test eval seed fishbase docker
 
 install:        ## install everything for local development
 	pip install -e ".[dashboard,dev]"
@@ -17,6 +17,9 @@ eval:           ## score the active models against the sample answer keys
 
 seed:
 	python scripts/seed_database.py --reset
+
+fishbase:       ## download FishBase + SeaLifeBase species recorded in Kenya into data/reference
+	python scripts/fetch_fishbase.py --country Kenya
 
 docker:
 	docker compose up --build
