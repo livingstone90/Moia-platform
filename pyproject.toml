@@ -26,6 +26,7 @@ dependencies = [
 dashboard = ["streamlit>=1.50", "plotly>=5.24"]
 speech = ["faster-whisper>=1.0"]
 postgres = ["psycopg[binary]>=3.1"]
+fishbase = ["pyarrow>=14"]   # scripts/fetch_fishbase.py reads the Parquet snapshots
 dev = ["pytest>=8", "ruff>=0.5"]
 
 [tool.setuptools.packages.find]

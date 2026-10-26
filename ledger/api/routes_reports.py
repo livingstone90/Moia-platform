@@ -1,14 +1,17 @@
 """Capture endpoints. Each returns draft records with validation flags for the collector to review."""
 from __future__ import annotations
 
+import mimetypes
 from datetime import datetime
 from pathlib import Path
 
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile
+from fastapi.responses import FileResponse
 from sqlalchemy.orm import Session
 
 from .. import reference
 from .. import repository as repo
+from ..db import Report
 from ..pipeline import PipelineResult
 from ..schemas import ApproveRequest, DraftOut, DraftRecord, ReportResponse, SourceKind, TextReport
 from .deps import check_bmu, get_session
@@ -78,11 +81,22 @@ async def report_document(request: Request, collector: str = Form(...), bmu: str
     return _respond(s, SourceKind.document, collector, bmu, res, text=res.ocr_text, media=_save_media(request, data, image.filename))
 
 
+@router.get("/reports/{report_id}/media", summary="Original photo, audio or page of a report, for side-by-side review")
+def report_media(report_id: int, request: Request, s: Session = Depends(get_session)):
+    rep = s.get(Report, report_id)
+    if not rep or not rep.media_path:
+        raise HTTPException(404, "No media for this report")
+    path = Path(rep.media_path).resolve()
+    if not path.is_relative_to(Path(request.app.state.settings.media_dir).resolve()) or not path.is_file():
+        raise HTTPException(404, "Media file not found")
+    return FileResponse(path, media_type=mimetypes.guess_type(path.name)[0] or "application/octet-stream")
+
+
 @router.get("/drafts/pending", summary="Drafts waiting for collector review")
 def pending(bmu: str | None = None, s: Session = Depends(get_session)):
     return [{"draft_id": d.id, "report_id": r.id, "kind": r.kind, "collector": r.collector, "bmu": r.bmu,
-             "engine": r.engine, "source_text": r.text, "draft": DraftRecord(**d.data), "flags": d.flags,
-             "created_at": r.created_at} for d, r in repo.pending_drafts(s, bmu)]
+             "engine": r.engine, "source_text": r.text, "has_media": bool(r.media_path), "draft": DraftRecord(**d.data),
+             "flags": d.flags, "created_at": r.created_at} for d, r in repo.pending_drafts(s, bmu)]
 
 
 @router.post("/drafts/{draft_id}/approve", summary="Collector approves a draft (with corrections)")

@@ -40,7 +40,7 @@ class CheckedDraft(BaseModel):
 
 
 class ModelInfo(BaseModel):
-    """What a processing stage is running, shown on /models and in the dashboard."""
+    """What a processing stage is running, reported by GET /models."""
     stage: str
     engine: str
     model: str

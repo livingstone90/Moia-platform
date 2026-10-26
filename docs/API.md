@@ -6,11 +6,13 @@ Interactive docs with try-it-out: **http://localhost:8000/docs** (OpenAPI JSON a
 |---|---|---|
 | GET | `/health` | Liveness |
 | GET | `/models` | Engine, model, licence and readiness for each processing stage |
-| GET | `/reference` | Species glossary, gear, BMUs |
+| GET | `/reference` | Species glossary, gear, BMUs, FishBase reference species per glossary key |
+| GET | `/reference/fishbase/{key}` | Every Kenyan FishBase / SeaLifeBase species in a glossary group |
 | POST | `/reports/text` | JSON `{text, collector, bmu}` → draft records |
 | POST | `/reports/voice` | multipart `collector, bmu, audio` → transcript + drafts |
 | POST | `/reports/photo` | multipart `collector, bmu, image` → species suggestion draft |
 | POST | `/reports/document` | multipart `collector, bmu, image` → OCR text + one draft per row |
+| GET | `/reports/{id}/media` | Original photo, audio or page of a report (for side-by-side review) |
 | GET | `/drafts/pending?bmu=` | Review queue |
 | POST | `/drafts/{id}/approve` | JSON `{approved_by, fields}`; `fields` holds corrections only |
 | POST | `/drafts/{id}/discard` | form `by` |
