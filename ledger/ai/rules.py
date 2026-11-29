@@ -12,9 +12,6 @@ from .. import reference
 from ..schemas import DraftRecord
 from .swahili_numbers import PEOPLE, parse_at
 
-GEAR_WORDS = {"mshipi": "handline", "nyavu": "gillnet", "jarife": "gillnet", "bunduki": "speargun",
-              "dema": "basket trap", "malema": "basket trap", "handline": "handline", "gillnet": "gillnet",
-              "speargun": "speargun"}
 WEIGHT_WORDS = {"kg", "kilo", "kilos", "kgs"}
 PRICE_WORDS = {"bei", "price", "@", "shilingi", "kes", "ksh"}
 CREW_WORDS = {"crew", "wavuvi", "watu", "fishers", "fishermen"}
@@ -24,7 +21,25 @@ def tokenize(text: str) -> list[str]:
     t = text.lower()
     t = re.sub(r"(\d+(?:\.\d+)?)\s*kg\b", r"\1 kg", t)
     t = re.sub(r"(\d+(?:\.\d+)?)/kg", r"\1 /kg", t)
-    return re.findall(r"\d+(?:\.\d+)?|@|[a-z]+", t)
+    return re.findall(r"\d+(?:\.\d+)?|@|[a-z']+", t)
+
+
+def merge_phrases(tokens: list[str], phrases) -> list[str]:
+    """Join tokens that spell a multi-word name ('kamba mawe', 'old ferry') into one token, longest match first."""
+    multi = {p for p in phrases if " " in p}
+    longest = max((p.count(" ") + 1 for p in multi), default=1)
+    out, i = [], 0
+    while i < len(tokens):
+        for n in range(min(longest, len(tokens) - i), 1, -1):
+            cand = " ".join(tokens[i:i + n])
+            if cand in multi:
+                out.append(cand)
+                i += n
+                break
+        else:
+            out.append(tokens[i])
+            i += 1
+    return out
 
 
 def _numbers(tokens: list[str]) -> list[tuple[int, int, float]]:
@@ -41,22 +56,20 @@ def _numbers(tokens: list[str]) -> list[tuple[int, int, float]]:
 
 
 def rule_extract(text: str) -> list[DraftRecord]:
-    toks = tokenize(text)
+    alias = reference.species_terms()
+    gear_words = {t: k for t, k in reference.gear_terms().items() if k != "other"}
+    sites = reference.site_terms(skip_common_words=True)
+    toks = merge_phrases(tokenize(text), [*alias, *gear_words, *sites])
     nums = _numbers(toks)
-    species = reference.species()
-    alias = {k: k for k in species} | {a: k for k, s in species.items() for a in s["aliases"] + [s["english"].lower()]}
+    ambiguous = reference.ambiguous_words()
 
-    site = next((b["landing_site"] for b in reference.bmus().values() if b["landing_site"].lower() in toks), None)
+    site = next((sites[t] for t in toks if t in sites), None)
     m = re.search(r"(?i:boat|boti|mashua)\s+([A-Z][a-z]+)", text)
     vessel = m.group(1) if m else None
     if not vessel:   # "Takaungu leo: Furaha, ..." -> a capitalised word right after a colon
         m = re.search(r":\s*([A-Z][a-z]+)", text)
         vessel = m.group(1) if m else None
-    gear = next((GEAR_WORDS[t] for t in toks if t in GEAR_WORDS), None)
-    if "ring" in toks and "net" in toks:
-        gear = "ring net"
-    elif "basket" in toks and "trap" in toks:
-        gear = "basket trap"
+    gear = next((gear_words[t] for t in toks if t in gear_words), None)
 
     crew = None
     for s, e, v in nums:
@@ -68,7 +81,12 @@ def rule_extract(text: str) -> list[DraftRecord]:
         crew = next((PEOPLE[t] for t in toks if t in PEOPLE and t.startswith("w")), None)
 
     # Species mentions split the report into segments; each segment holds that species' weight and price.
-    mentions = [(i, alias[t]) for i, t in enumerate(toks) if t in alias]
+    starts = {s for s, _, _ in nums}
+
+    def quantity_follows(i: int) -> bool:
+        return any(j in starts or (j < len(toks) and toks[j] in WEIGHT_WORDS) for j in (i + 1, i + 2))
+
+    mentions = [(i, alias[t]) for i, t in enumerate(toks) if t in alias and (t not in ambiguous or quantity_follows(i))]
     records: list[DraftRecord] = []
     for n, (pos, key) in enumerate(mentions):
         if any(r.species_local == key for r in records):

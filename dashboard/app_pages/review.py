@@ -3,13 +3,12 @@ from itertools import groupby
 
 import api_client as api
 import streamlit as st
-from common import KINDS, context, kind_label, media, reference, review_card, show_source
+from common import KINDS, context, kind_label, media, page_header, reference, review_card, show_source
 
 ref = reference()
 bmu, collector = context()
 
-st.title("Review queue")
-st.caption("Drafts waiting for a collector. Check each one against its source, correct flagged fields and approve.")
+page_header("Review queue", "Drafts waiting for a collector. Check each against its source, fix flagged fields, then approve.")
 
 a, b = st.columns([1, 2], vertical_alignment="bottom")
 scope = a.segmented_control("Show", ["This BMU", "All BMUs"], default="This BMU", required=True)

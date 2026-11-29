@@ -13,7 +13,7 @@ def test_health_and_models(client):
 
 
 def test_text_report_review_and_audit(client):
-    r = client.post("/reports/text", json={"text": "Kamba 2.5 kilo bei 1800, Kuruwitu, mashua Imani",
+    r = client.post("/reports/text", json={"text": "Kamba mawe 2.5 kilo bei 1800, Kuruwitu, mashua Imani",
                                            "collector": "Amina Said", "bmu": "kuruwitu"}).json()
     d = r["drafts"][0]
     assert d["flags"] == {"crew": "Missing"}

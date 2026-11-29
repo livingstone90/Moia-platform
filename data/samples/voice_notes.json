@@ -1,5 +1,5 @@
 [
-  {"id": "v1", "bmu": "vipingo",
+  {"id": "v1", "bmu": "kuruwitu",
    "transcript_sw": "Mashua Baraka, wavuvi watatu, tafi kilo nne na nusu, bei shilingi mia tatu kwa kilo, Vipingo.",
    "translation_en": "Boat Baraka, three fishers, 4.5 kg of rabbitfish (tafi), KES 300 per kg, Vipingo.",
    "expected": [{"landing_site": "Vipingo", "vessel": "Baraka", "crew": 3, "gear": null, "species_local": "tafi", "weight_kg": 4.5, "price_kes_per_kg": 300}]},

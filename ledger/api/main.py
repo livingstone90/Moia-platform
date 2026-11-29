@@ -16,7 +16,7 @@ from ..config import Settings, get_settings
 from ..db import make_session_factory
 from ..pipeline import Pipeline
 from ..synthetic import generate
-from . import routes_analytics, routes_records, routes_reports, routes_system
+from . import routes_analytics, routes_baskets, routes_landings, routes_records, routes_reports, routes_system
 
 log = logging.getLogger("ledger")
 
@@ -42,7 +42,7 @@ def create_app(settings: Settings | None = None, models: ModelRegistry | None = 
     app = FastAPI(title="MOAI Catch Ledger API", version=__version__, lifespan=lifespan,
                   description="Capture -> AI processing -> collector approval -> verified records -> analytics. "
                               "See /models for the model used at each processing stage.")
-    for r in (routes_system, routes_reports, routes_records, routes_analytics):
+    for r in (routes_system, routes_reports, routes_baskets, routes_records, routes_analytics, routes_landings):
         app.include_router(r.router)
     return app
 

@@ -1,4 +1,4 @@
-.PHONY: install api dashboard test eval seed fishbase docker
+.PHONY: install api dashboard test eval seed fishbase import-county docker
 
 install:        ## install everything for local development
 	pip install -e ".[dashboard,dev]"
@@ -20,6 +20,9 @@ seed:
 
 fishbase:       ## download FishBase + SeaLifeBase species recorded in Kenya into data/reference
 	python scripts/fetch_fishbase.py --country Kenya
+
+import-county:  ## import the county catch-return workbooks in data/county data and print the quality report
+	python scripts/import_county_workbooks.py "data/county data"
 
 docker:
 	docker compose up --build

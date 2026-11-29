@@ -12,7 +12,7 @@ from datetime import datetime, timedelta, timezone
 
 from . import reference
 
-SPECIES_SHARE = {"tafi": .22, "changu": .16, "pweza": .15, "pono": .14, "kolekole": .11, "mkundaji": .09, "ngisi": .08, "kamba": .05}
+SPECIES_SHARE = {"tafi": .22, "changu": .16, "pweza": .15, "pono": .14, "kolekole": .11, "mkundaji": .09, "ngisi": .08, "kamba mawe": .05}
 GEAR = ["handline", "gillnet", "basket trap", "speargun", "ring net"]
 VESSELS = ["Baraka", "Neema", "Upendo", "Tumaini", "Imani", "Furaha", "Subira", "Amani", "Rehema", "Bahati", "Jasiri", "Pendo"]
 SOURCES = {"voice": .45, "text": .25, "photo": .12, "document": .10, "form": .08}
@@ -29,7 +29,7 @@ def generate(end: datetime | None = None, weeks: int = 6, seed: int = 20261013) 
         if day.weekday() == 4 and rnd.random() < .7:        # fewer trips on Fridays
             continue
         week = d // 7
-        for b in reference.bmus().values():
+        for b in reference.pilot_bmus().values():
             for _ in range(4 + rnd.randrange(3)):
                 sp = rnd.choices(list(SPECIES_SHARE), weights=list(SPECIES_SHARE.values()))[0]
                 s = species[sp]

@@ -21,7 +21,7 @@ def models(request: Request):
 
 @router.get("/reference")
 def ref():
-    return {"species": reference.species(), "gear": reference.gear(), "bmus": reference.bmus(),
+    return {"species": reference.species(), "gear": reference.gear(), "vessels": reference.vessels(), "bmus": reference.bmus(),
             "fishbase": {k: reference.fishbase_profile(k) for k in reference.species()}}
 
 

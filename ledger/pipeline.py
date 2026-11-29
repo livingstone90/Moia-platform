@@ -11,6 +11,7 @@ from dataclasses import dataclass
 
 from .ai.llm_client import LLMError
 from .ai.registry import ModelRegistry
+from .basket import net_weight, split_basket
 from .schemas import CheckedDraft, DraftRecord
 from .validation import validate
 
@@ -23,6 +24,7 @@ class PipelineResult:
     engine: str
     transcript: str | None = None
     ocr_text: str | None = None
+    basket: dict | None = None
 
 
 class Pipeline:
@@ -59,6 +61,33 @@ class Pipeline:
         base.note = (f"Suggested {base.species_local} ({conf:.0%}). " if base.species_local else "") + (s.get("note") or "")
         base.note += " Weight and price are entered by the collector."
         return PipelineResult([validate(base)], f"species:{self.m.species.name}")
+
+    def process_basket(self, image: bytes, media_type: str, landing_site: str | None, gross_kg: float, tare_kg: float = 0.0,
+                       corrections: dict[str, float] | None = None, likely: list[str] | None = None) -> PipelineResult:
+        """Photo of the top of a basket + its weighed total -> one draft per species with its share of the net weight."""
+        net_weight(gross_kg, tare_kg)                       # reject impossible weights before calling a model
+        try:
+            comp = self.m.species.composition(image, media_type, likely)
+        except LLMError as exc:
+            log.warning("Species model failed on basket: %s", exc)
+            comp = {"species": [], "note": "Species model unavailable; collector names the species"}
+        split = split_basket(comp.get("species") or [], gross_kg, tare_kg, corrections)
+        drafts = []
+        for line in split.lines:
+            d = DraftRecord(landing_site=landing_site, species_local=line.species_local, weight_kg=line.weight_kg)
+            if not line.species_local or line.confidence < 0.7:
+                d.uncertain.append("species_local")
+            if split.label != f"main: {line.species_local}" and len(split.lines) > 1:
+                d.uncertain.append("weight_kg")          # split weights are estimates; single-species baskets are weighed
+            seen = f"{line.visible_count} visible, " if line.visible_count else ""
+            merged = f" (includes {', '.join(line.merged)})" if line.merged else ""
+            d.note = (f"Basket {split.net_kg} kg net ({split.label}). {line.species_local or 'Unnamed species'}{merged}: "
+                      f"{seen}{line.share:.0%} of the weight" + (f", photo share {line.estimated_share:.0%} × factor {line.factor}"
+                                                                if line.factor != 1.0 else "") + ". Price entered by the collector.")
+            drafts.append(validate(d))
+        res = PipelineResult(drafts, f"basket:{self.m.species.name}")
+        res.basket = split.as_dict() | {"model_note": comp.get("note"), "single_species": comp.get("single_species")}
+        return res
 
     def process_document(self, image: bytes, media_type: str) -> PipelineResult:
         try:

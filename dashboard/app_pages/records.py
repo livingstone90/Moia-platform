@@ -2,12 +2,11 @@
 import api_client as api
 import pandas as pd
 import streamlit as st
-from common import KINDS, kind_label, media, reference, show_source, species_label
+from common import KINDS, kind_label, media, page_header, reference, show_source, species_label
 
 ref = reference()
 
-st.title("Records")
-st.caption("Only collector-approved data is stored. Open a record to see where it came from and what was corrected.")
+page_header("Records", "Every approved landing. Select a row to see its source, the AI draft, corrections and audit trail.")
 
 a, b, c = st.columns([1, 2, 1], vertical_alignment="bottom")
 fb = a.selectbox("BMU", list(ref["bmus"]), index=None, placeholder="All BMUs", format_func=lambda x: ref["bmus"][x]["name"])

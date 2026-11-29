@@ -4,10 +4,16 @@ from __future__ import annotations
 import api_client as api
 import streamlit as st
 
-KINDS = ["photo", "voice", "text", "document", "form"]
-KIND_LABEL = {"photo": "Catch photo", "voice": "Voice note", "text": "Text message", "document": "Logbook page", "form": "Form"}
-KIND_ICON = {"photo": ":material/photo_camera:", "voice": ":material/mic:", "text": ":material/sms:",
+KINDS = ["basket", "photo", "voice", "text", "document", "form"]
+KIND_LABEL = {"basket": "Basket photo", "photo": "Catch photo", "voice": "Voice note", "text": "Text message", "document": "Logbook page", "form": "Form"}
+KIND_ICON = {"basket": ":material/shopping_basket:", "photo": ":material/photo_camera:", "voice": ":material/mic:", "text": ":material/sms:",
              "document": ":material/menu_book:", "form": ":material/edit_note:"}
+# Charts: one categorical order (validated default palette), assigned to entities, never cycled.
+SERIES = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+OTHER = "#9aa4ad"
+GROUP_LABEL = {"pelagic": "Pelagic fish", "demersal": "Reef & bottom fish", "sharks_rays_sardines": "Sharks, rays & sardines",
+               "molluscs_echinoderms": "Octopus, squid & sea cucumber", "crustaceans": "Lobster, prawns & crab"}
+GROUP_COLOR = dict(zip(GROUP_LABEL.values(), SERIES))
 FIELD_LABEL = {"species_local": "Species", "weight_kg": "Weight (kg)", "price_kes_per_kg": "Price (KES/kg)", "landing_site": "Landing site",
                "vessel": "Boat", "crew": "Crew", "gear": "Gear", "date": "Date"}
 
@@ -36,13 +42,16 @@ def kind_label(kind: str) -> str:
 
 def species_label(key: str | None, ref: dict) -> str:
     sp = ref["species"].get(key) if key else None
-    return f"{key.capitalize()} ({sp['english']})" if sp else (key or "")
+    if not sp:
+        return key or ""
+    english = sp["english"].split(" (")[0]          # "Trevally (cavalla jack)" -> "Trevally"
+    return english if english.lower() == key else f"{key.capitalize()} ({english})"
 
 
 def show_source(kind: str, *, data: bytes | None = None, text: str | None = None, ocr_text: str | None = None):
     """The original input, shown next to the drafts so the collector can check them against it."""
-    if kind in ("photo", "document") and data:
-        st.image(data, width="stretch", caption="Catch photo" if kind == "photo" else "Logbook page")
+    if kind in ("basket", "photo", "document") and data:
+        st.image(data, width="stretch", caption={"basket": "Basket photo", "photo": "Catch photo"}.get(kind, "Logbook page"))
     elif kind == "voice" and data:
         st.audio(data)
     if text:
@@ -105,7 +114,8 @@ def review_card(item: dict, ref: dict, collector: str, *, show_kind: bool = Fals
 
         k = f"draft{did}_"
         sp_keys, gears = list(ref["species"]), list(ref["gear"])
-        sites = [b["landing_site"] for b in ref["bmus"].values()]
+        own = ref["bmus"].get(st.session_state.get("bmu"), {}).get("landing_sites", [])   # the collector's BMU first
+        sites = list(dict.fromkeys(own + [s for b in ref["bmus"].values() for s in b["landing_sites"]]))
         species = st.selectbox(_label("species_local", flags), sp_keys, key=k + "species",
                                index=sp_keys.index(d["species_local"]) if d.get("species_local") in sp_keys else None,
                                placeholder="Choose species", format_func=lambda x: species_label(x, ref))
@@ -147,3 +157,34 @@ def review_card(item: dict, ref: dict, collector: str, *, show_kind: bool = Fals
             st.rerun()
         except api.APIError as exc:
             st.error(str(exc), icon=":material/error:")
+
+
+def style(fig, *, height: int = 320, legend: bool = True, pct: bool = False):
+    """House style for Plotly charts: quiet axes, legend on top, compact margins, unified hover on time series."""
+    fig.update_layout(height=height, margin=dict(l=8, r=8, t=36 if legend else 8, b=8), title=None, font=dict(size=12),
+                      showlegend=legend, legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0, title=None),
+                      hoverlabel=dict(font_size=12), bargap=0.25)
+    fig.update_xaxes(showgrid=False, title=None)
+    fig.update_yaxes(gridcolor="rgba(128,128,128,0.18)", zeroline=False, title=None, tickformat=".0%" if pct else None)
+    fig.update_traces(selector=dict(type="scatter"), line=dict(width=2), marker=dict(size=8))
+    return fig
+
+
+def show(fig, where=st, *, caption: str | None = None, **kw):
+    """Chart with its title as a heading above it (Plotly titles collide with legends)."""
+    title = fig.layout.title.text
+    if title:
+        where.markdown(f"**{title}**")
+    where.plotly_chart(style(fig, **kw), width="stretch", config={"displaylogo": False})
+    if caption:
+        where.caption(caption)
+
+
+def species_colors(order: list[str]) -> dict[str, str]:
+    """Fixed colour per species name for the first 8; anything else is 'Other' grey."""
+    return {name: (SERIES[i] if i < len(SERIES) else OTHER) for i, name in enumerate(order)} | {"Other": OTHER}
+
+
+def page_header(title: str, subtitle: str):
+    st.title(title)
+    st.caption(subtitle)

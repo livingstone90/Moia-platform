@@ -14,10 +14,10 @@ import re
 
 from .. import reference
 from ..schemas import DraftRecord
+from .rules import merge_phrases
 
 DATE = re.compile(r"(\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4})")
 NUM = re.compile(r"\d+(?:[.,]\d+)?")
-GEAR_PHRASES = ["basket trap", "ring net", "handline", "gillnet", "speargun"]
 
 
 def _num(s: str) -> float:
@@ -25,9 +25,10 @@ def _num(s: str) -> float:
 
 
 def parse_catch_sheet(text: str) -> list[DraftRecord]:
-    species = reference.species()
-    alias = {k: k for k in species} | {a: k for k, s in species.items() for a in s["aliases"] + [s["english"].lower()]}
-    sites = {b["landing_site"].lower(): b["landing_site"] for b in reference.bmus().values()}
+    alias = reference.species_terms()
+    sites = reference.site_terms()
+    site_re = re.compile(r"\b(" + "|".join(re.escape(s) for s in sorted(sites, key=len, reverse=True)) + r")\b")
+    gear_phrases = sorted((t for t, k in reference.gear_terms().items() if k != "other"), key=len, reverse=True)
     out: list[DraftRecord] = []
     row_no = 0
     for raw in text.splitlines():
@@ -39,24 +40,27 @@ def parse_catch_sheet(text: str) -> list[DraftRecord]:
         line = raw[m.end():]
         low = line.lower()
         uncertain: list[str] = []
-        site = next((v for k, v in sites.items() if k in low), None)
-        gear = next((g for g in GEAR_PHRASES if g in low), None)
+        m_site = site_re.search(low)
+        site = sites[m_site.group(1)] if m_site else None
+        g_hit = next((g for g in gear_phrases if re.search(rf"\b{re.escape(g)}\b", low)), None)
+        gear = reference.normalise_gear(g_hit)
         # boat = first capitalised word after the site that is not a species
         words = re.findall(r"[A-Za-z]+", line)
         vessel = None
-        if site and site in words:
-            for w in words[words.index(site) + 1:]:
+        last = re.findall(r"[A-Za-z]+", site)[-1] if site else None    # 'Old Ferry' -> 'Ferry'
+        if last and last in words:
+            for w in words[words.index(last) + 1:]:
                 if w.lower() not in alias and w[0].isupper():
                     vessel = w
                     break
         # crew = first standalone small integer before the gear/species part
         crew = None
-        head = low.split(gear)[0] if gear else low
+        head = low.split(g_hit)[0] if g_hit else low
         ints = [int(x) for x in re.findall(r"(?<![\d.])\d{1,2}(?![\d.])", head)]
         if ints:
             crew = ints[-1]
         # species with their weights, then prices
-        tokens = re.findall(r"[a-z]+|\d+(?:[.,]\d+)?", low)
+        tokens = merge_phrases(re.findall(r"[a-z]+|\d+(?:[.,]\d+)?", low), alias)
         pairs: list[tuple[str, float | None]] = []
         last_idx = -1
         for i, t in enumerate(tokens):
