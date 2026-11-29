@@ -1,10 +1,10 @@
-"""Species suggestion from catch photos."""
+"""Species from catch photos: one fish (`suggest`) or the visible top layer of a basket (`composition`)."""
 from __future__ import annotations
 
 from .. import reference
 from ..schemas import ModelInfo
 from .llm_client import OpenAICompatibleClient
-from .prompts import species_prompt
+from .prompts import basket_prompt, species_prompt
 
 
 class ManualSpecies:
@@ -18,9 +18,13 @@ class ManualSpecies:
     def suggest(self, image: bytes, media_type: str) -> dict:
         return {"species_local": None, "confidence": 0.0, "note": "Species not suggested; collector selects it"}
 
+    def composition(self, image: bytes, media_type: str, likely: list[str] | None = None) -> dict:
+        return {"species": [], "single_species": None, "note": "No vision model; collector names the species"}
+
 
 class VisionLLMSpecies:
-    """Open vision-language model (e.g. Qwen3-VL). Phase 2: replace with a classifier fine-tuned on approved photos."""
+    """Open vision-language model (e.g. Qwen3-VL). Zero-shot accuracy on fish is low (FishNet++ benchmark),
+    so its answers are drafts for the collector. Phase 2: a fish finder plus a classifier trained on approved photos."""
     name = "vision_llm"
 
     def __init__(self, client: OpenAICompatibleClient, model: str):
@@ -35,3 +39,9 @@ class VisionLLMSpecies:
         s = self.client.chat_json(self.model, species_prompt(), image, media_type)
         s["species_local"] = reference.normalise_species(s.get("species_local"))
         return s
+
+    def composition(self, image: bytes, media_type: str, likely: list[str] | None = None) -> dict:
+        out = self.client.chat_json(self.model, basket_prompt(likely), image, media_type)
+        species = out.get("species")
+        out["species"] = species if isinstance(species, list) else []
+        return out

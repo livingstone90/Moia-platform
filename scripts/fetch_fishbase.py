@@ -119,6 +119,10 @@ def link_groups(species: list[dict]) -> dict[str, dict]:
     glossary = json.loads((REF / "species.json").read_text(encoding="utf-8"))
     groups = {}
     for g in glossary:
+        if not g["scientific"]:          # mixed categories ('fulusi', 'other pelagics') have no single taxon
+            groups[g["key"]] = {"taxon": None, "rank": None, "representative": None, "members": []}
+            print(f"  {g['key']:<14} (no taxon)")
+            continue
         sci = g["scientific"].replace(" spp.", "").strip()
         if " " in sci:
             rank, members = "species", [s for s in species if s["scientific"] == sci]
@@ -128,18 +132,19 @@ def link_groups(species: list[dict]) -> dict[str, dict]:
             rank, members = "genus", [s for s in species if s["genus"] == sci]
 
         key = g["key"]
+        names = {key, *(a for a in g["aliases"] if a.isalpha())}   # Swahili key plus single-word local aliases
 
         def score(s: dict) -> tuple:
             # prefer the species called by this name in the country, then in Tanzania, then any with a photo
             local, tz = [n.lower() for n in s["swahili"]], [n.lower() for n in s["swahili_tz"]]
             imp = s["importance"] if s["importance"] in IMPORTANCE else None
-            return (key in local, key in tz, any(n.startswith(key + " ") for n in local + tz), s["photo"] is not None,
-                    -IMPORTANCE.index(imp) if imp else -len(IMPORTANCE), s["max_length_cm"] or 0)
+            return (key in local, bool(names & set(local)), key in tz, any(n.startswith(key + " ") for n in local + tz),
+                    s["photo"] is not None, -IMPORTANCE.index(imp) if imp else -len(IMPORTANCE), s["max_length_cm"] or 0)
 
         best = max(members, key=score) if members else None
         groups[key] = {"taxon": sci, "rank": rank, "representative": best["id"] if best else None,
                        "members": [s["id"] for s in sorted(members, key=score, reverse=True)]}
-        print(f"  {key:<10} {sci:<16} {len(members):>3} species · shown: {best['scientific'] if best else '-'}")
+        print(f"  {key:<14} {sci:<24} {len(members):>3} species · shown: {best['scientific'] if best else '-'}")
     return groups
 
 

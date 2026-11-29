@@ -2,14 +2,12 @@
 import api_client as api
 import pandas as pd
 import streamlit as st
-from common import reference, species_label
+from common import page_header, reference, species_label
 
 ref = reference()
 fb = ref.get("fishbase") or {}
 
-st.title("Species reference")
-st.caption("The species names collectors use, each linked to FishBase or SeaLifeBase species recorded in Kenya. "
-           "Review cards show the reference photo so collectors can compare it with the catch.")
+page_header("Species reference", "The 43 county species categories, linked to FishBase and SeaLifeBase species recorded in Kenya.")
 
 if not any(fb.values()):
     st.warning("Run `make fishbase` to download the Kenyan species list, then restart the API.", title="FishBase data not loaded",

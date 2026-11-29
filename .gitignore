@@ -10,3 +10,9 @@ venv/
 media/
 .DS_Store
 data/fishbase_cache/
+
+# local logs
+*.log
+
+# raw county workbooks: real data, kept out of git (see data/reference/README.md)
+data/county data/

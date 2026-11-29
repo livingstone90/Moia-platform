@@ -61,6 +61,64 @@ class Record(Base):
     synthetic: Mapped[bool] = mapped_column(Boolean, default=False)
 
 
+class MonthlyLanding(Base):
+    """A BMU's monthly total for one species, imported from the county's catch returns (not individual landings)."""
+    __tablename__ = "monthly_landings"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    bmu: Mapped[str] = mapped_column(String(40), index=True)
+    year: Mapped[int] = mapped_column(Integer, index=True)
+    month: Mapped[int] = mapped_column(Integer)
+    species_local: Mapped[str] = mapped_column(String(40), index=True)
+    county_category: Mapped[str] = mapped_column(String(80))       # row label as written in the workbook
+    weight_kg: Mapped[float | None] = mapped_column(Float)
+    price_kes_per_kg: Mapped[float | None] = mapped_column(Float)
+    value_kes: Mapped[float | None] = mapped_column(Float)
+    flags: Mapped[list] = mapped_column(JSON, default=list)       # data-quality checks this row failed
+    source_file: Mapped[str] = mapped_column(String(200))
+    source_sheet: Mapped[str] = mapped_column(String(80))
+    import_id: Mapped[int] = mapped_column(ForeignKey("imports.id"))
+
+
+class Import(Base):
+    """One import of county workbooks, with the data-quality report sent back to the county."""
+    __tablename__ = "imports"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    files: Mapped[list] = mapped_column(JSON)
+    imported_by: Mapped[str] = mapped_column(String(120))
+    months: Mapped[int] = mapped_column(Integer)
+    rows: Mapped[int] = mapped_column(Integer)
+    issues: Mapped[list] = mapped_column(JSON)
+    notes: Mapped[list] = mapped_column(JSON)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
+class Basket(Base):
+    """A basket photo with its weighed total and the species split worked out from the photo."""
+    __tablename__ = "baskets"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    report_id: Mapped[int] = mapped_column(ForeignKey("reports.id"), index=True)
+    bmu: Mapped[str] = mapped_column(String(40), index=True)
+    landing_site: Mapped[str | None] = mapped_column(String(80))
+    gross_kg: Mapped[float] = mapped_column(Float)
+    tare_kg: Mapped[float] = mapped_column(Float, default=0.0)
+    net_kg: Mapped[float] = mapped_column(Float)
+    label: Mapped[str] = mapped_column(String(80))
+    estimated: Mapped[dict] = mapped_column(JSON)        # species -> share seen in the photo, before correction
+    split: Mapped[dict] = mapped_column(JSON)            # full split, as shown to the collector
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
+class BasketCalibration(Base):
+    """The same basket sorted and weighed by species: the ground truth behind the correction factors."""
+    __tablename__ = "basket_calibrations"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    basket_id: Mapped[int] = mapped_column(ForeignKey("baskets.id"), unique=True)
+    bmu: Mapped[str] = mapped_column(String(40), index=True)
+    sorted_kg: Mapped[dict] = mapped_column(JSON)
+    by: Mapped[str] = mapped_column(String(120))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
 class AuditEvent(Base):
     __tablename__ = "audit_events"
     id: Mapped[int] = mapped_column(primary_key=True)

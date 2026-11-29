@@ -16,6 +16,7 @@ class SourceKind(str, Enum):
     text = "text"
     photo = "photo"
     document = "document"
+    basket = "basket"
     form = "form"
 
 
@@ -70,6 +71,13 @@ class ReportResponse(BaseModel):
     drafts: list[DraftOut]
     transcript: str | None = None
     ocr_text: str | None = None
+    basket: dict | None = None      # basket photos: net weight, species split, label, basket_id
+
+
+class CalibrationIn(BaseModel):
+    """A calibration basket: after the photo, the collector sorted the basket and weighed each species."""
+    sorted_kg: dict[str, float]
+    by: str
 
 
 class ApproveRequest(BaseModel):

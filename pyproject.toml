@@ -20,6 +20,7 @@ dependencies = [
   "numpy>=1.26",
   "pillow>=10",
   "pytesseract>=0.3.10",
+  "openpyxl>=3.1",   # county catch-return workbooks
 ]
 
 [project.optional-dependencies]

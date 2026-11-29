@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="40" viewBox="0 0 240 40">
+  <g fill="#16707F">
+    <path d="M6 20c6-8 16-11 24-7l6-5v24l-6-5c-8 4-18 1-24-7z"/>
+    <circle cx="14" cy="18" r="1.8" fill="#fff"/>
+  </g>
+  <text x="44" y="19" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#14232F">MOAI Catch Ledger</text>
+  <text x="44" y="34" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#5b6b78">Kilifi County · BMU pilot</text>
+</svg>

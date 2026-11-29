@@ -11,6 +11,7 @@ from sqlalchemy.orm import Session
 
 from .. import reference
 from .. import repository as repo
+from ..basket import net_weight
 from ..db import Report
 from ..pipeline import PipelineResult
 from ..schemas import ApproveRequest, DraftOut, DraftRecord, ReportResponse, SourceKind, TextReport
@@ -40,7 +41,7 @@ async def _read(f: UploadFile) -> bytes:
 def _respond(s: Session, kind: SourceKind, collector: str, bmu: str, res: PipelineResult, *, text=None, media=None) -> ReportResponse:
     rep = repo.add_report(s, kind.value, collector, bmu, text=text, media_path=media, engine=res.engine)
     drafts = repo.add_drafts(s, rep, res.drafts)
-    return ReportResponse(report_id=rep.id, kind=kind, engine=res.engine, transcript=res.transcript, ocr_text=res.ocr_text,
+    return ReportResponse(report_id=rep.id, kind=kind, engine=res.engine, transcript=res.transcript, ocr_text=res.ocr_text, basket=res.basket,
                           drafts=[DraftOut(draft_id=d.id, draft=c.draft, flags=c.flags) for d, c in zip(drafts, res.drafts)])
 
 
@@ -70,6 +71,30 @@ async def report_photo(request: Request, collector: str = Form(...), bmu: str = 
     data = await _read(image)
     res = request.app.state.pipeline.process_photo(data, image.content_type or "image/jpeg", reference.bmus()[bmu]["landing_site"])
     return _respond(s, SourceKind.photo, collector, bmu, res, media=_save_media(request, data, image.filename))
+
+
+@router.post("/reports/basket", response_model=ReportResponse,
+             summary="Photo of a basket + its weight -> weight per species (top layer gives the mix, the scale gives the total)")
+async def report_basket(request: Request, collector: str = Form(...), bmu: str = Form(...), gross_kg: float = Form(...),
+                        tare_kg: float = Form(0.0), landing_site: str | None = Form(None),
+                        image: UploadFile = File(...), s: Session = Depends(get_session)):
+    check_bmu(bmu)
+    site = reference.canonical_site(landing_site) if landing_site else reference.bmus()[bmu]["landing_site"]
+    if not site:
+        raise HTTPException(422, f"Unknown landing site: {landing_site}")
+    try:
+        net_weight(gross_kg, tare_kg)
+    except ValueError as exc:
+        raise HTTPException(422, str(exc))
+    data = await _read(image)
+    factors = {k: v["factor"] for k, v in repo.basket_corrections(s, bmu).items() if v["ready"]}
+    likely = repo.likely_species(s, bmu, datetime.now().month)
+    res = request.app.state.pipeline.process_basket(data, image.content_type or "image/jpeg", site, gross_kg, tare_kg,
+                                                    corrections=factors, likely=likely)
+    out = _respond(s, SourceKind.basket, collector, bmu, res, media=_save_media(request, data, image.filename))
+    b = repo.add_basket(s, s.get(Report, out.report_id), site, res.basket)
+    out.basket = res.basket | {"basket_id": b.id, "likely_species": likely}
+    return out
 
 
 @router.post("/reports/document", response_model=ReportResponse, summary="Catch sheet / logbook page -> OCR -> draft rows")

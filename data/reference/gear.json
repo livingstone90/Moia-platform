@@ -1,7 +1,16 @@
 [
-  {"key": "handline", "swahili": ["mshipi"]},
-  {"key": "gillnet", "swahili": ["nyavu", "jarife"]},
-  {"key": "basket trap", "swahili": ["dema", "malema"]},
-  {"key": "speargun", "swahili": ["bunduki"]},
-  {"key": "ring net", "swahili": ["ringnet"]}
+  {"key": "handline", "code": "HL", "swahili": ["mshipi"], "english": ["hand line"]},
+  {"key": "gillnet", "code": "GN", "swahili": ["nyavu", "jarife"], "english": ["gill net"]},
+  {"key": "basket trap", "code": "BT", "swahili": ["dema", "malema"], "english": ["trap", "basket"]},
+  {"key": "speargun", "code": "SG", "swahili": ["bunduki"], "english": ["spear gun", "spear"]},
+  {"key": "ring net", "code": "RN", "swahili": ["ringnet"], "english": ["ringnet"]},
+  {"key": "dropline", "code": "DL", "swahili": [], "english": ["drop line"]},
+  {"key": "longline", "code": "LL", "swahili": [], "english": ["long line"]},
+  {"key": "beach seine", "code": "BS", "swahili": [], "english": ["beachseine"]},
+  {"key": "scoop net", "code": "SN", "swahili": [], "english": ["scoopnet"]},
+  {"key": "monofilament net", "code": "MF", "swahili": [], "english": ["monofilament"]},
+  {"key": "reef seine", "code": "RS", "swahili": [], "english": ["reefseine"]},
+  {"key": "cast net", "code": "CN", "swahili": [], "english": ["castnet"]},
+  {"key": "trolling line", "code": "TL", "swahili": [], "english": ["trolling", "troll line"]},
+  {"key": "other", "code": "OT", "swahili": [], "english": []}
 ]

@@ -7,7 +7,8 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from . import reference
-from .db import AuditEvent, Draft, Record, Report, utcnow
+from .basket import correction_factors
+from .db import AuditEvent, Basket, BasketCalibration, Draft, Import, MonthlyLanding, Record, Report, utcnow
 from .schemas import EDITABLE_FIELDS, REQUIRED_FOR_APPROVAL, CheckedDraft
 
 
@@ -65,10 +66,10 @@ def approve_draft(s: Session, draft_id: int, approved_by: str, fields: dict) -> 
     missing = [k for k in REQUIRED_FOR_APPROVAL if final.get(k) in (None, "")]
     if missing:
         raise ApprovalError(f"Fill in before approving: {missing}")
-    bmu = reference.bmu_for_site(final["landing_site"])
+    report = s.get(Report, d.report_id)
+    bmu = reference.bmu_for_site(final["landing_site"], prefer=report.bmu)
     if not bmu:
         raise ApprovalError("Unknown landing site")
-    report = s.get(Report, d.report_id)
     landed = _aware(report.created_at)
     if final.get("date"):
         for fmt in ("%d/%m/%y", "%d/%m/%Y", "%Y-%m-%d"):
@@ -78,7 +79,7 @@ def approve_draft(s: Session, draft_id: int, approved_by: str, fields: dict) -> 
             except ValueError:
                 continue
     corrections = {k: {"from": d.data.get(k), "to": v} for k, v in fields.items() if str(d.data.get(k)) != str(v)}
-    rec = Record(draft_id=d.id, bmu=bmu["id"], landing_site=bmu["landing_site"], vessel=final.get("vessel"),
+    rec = Record(draft_id=d.id, bmu=bmu["id"], landing_site=reference.canonical_site(final["landing_site"]), vessel=final.get("vessel"),
                  crew=int(final["crew"]) if final.get("crew") not in (None, "") else None, gear=final.get("gear"),
                  species_local=final["species_local"], weight_kg=float(final["weight_kg"]),
                  price_kes_per_kg=float(final["price_kes_per_kg"]), source=report.kind, collector=approved_by,
@@ -99,10 +100,10 @@ def discard_draft(s: Session, draft_id: int, by: str):
     audit(s, "draft", d.id, "discarded", {"by": by})
 
 
-def add_form_record(s: Session, data: dict, collector: str) -> Record:
-    bmu = reference.bmu_for_site(data["landing_site"])
+def add_form_record(s: Session, data: dict, collector: str, bmu: str | None = None) -> Record:
+    b = reference.bmu_for_site(data["landing_site"], prefer=bmu)
     now = utcnow()
-    rec = Record(bmu=bmu["id"], landing_site=bmu["landing_site"], vessel=data.get("vessel"), crew=data.get("crew"),
+    rec = Record(bmu=b["id"], landing_site=reference.canonical_site(data["landing_site"]), vessel=data.get("vessel"), crew=data.get("crew"),
                  gear=data.get("gear"), species_local=data["species_local"], weight_kg=float(data["weight_kg"]),
                  price_kes_per_kg=float(data["price_kes_per_kg"]), source="form", collector=collector,
                  landed_at=_aware(data.get("landed_at") or now), verified_at=now, corrected=False, synthetic=False)
@@ -159,3 +160,102 @@ def record_with_audit(s: Session, record_id: int) -> dict | None:
         out["source_report"] = {"id": rep.id, "kind": rep.kind, "text": rep.text, "engine": rep.engine, "media_path": rep.media_path}
     out["audit"] = [{"event": e.event, "entity": e.entity, "detail": e.detail, "at": _aware(e.at).isoformat()} for e in events]
     return out
+
+
+def store_import(s: Session, result, imported_by: str) -> Import:
+    """Save an import of county workbooks. Re-importing a file replaces its earlier rows (per BMU and file)."""
+    rows = result.rows()
+    for bmu, f in {(r["bmu"], r["source_file"]) for r in rows}:
+        s.query(MonthlyLanding).filter(MonthlyLanding.bmu == bmu, MonthlyLanding.source_file == f).delete()
+    imp = Import(files=sorted({r["source_file"] for r in rows}), imported_by=imported_by, months=len(result.months),
+                 rows=len(rows), issues=result.issues, notes=result.notes)
+    s.add(imp)
+    s.flush()
+    s.add_all(MonthlyLanding(bmu=r["bmu"], year=r["year"], month=r["month"], species_local=r["species_local"],
+                             county_category=r["county_category"], weight_kg=r["kg"], price_kes_per_kg=r["price_kes_per_kg"],
+                             value_kes=r["value_kes"], flags=r["flags"], source_file=r["source_file"],
+                             source_sheet=r["source_sheet"], import_id=imp.id) for r in rows)
+    audit(s, "import", imp.id, "imported", {"by": imported_by, "files": imp.files, "rows": imp.rows, "issues": len(imp.issues)})
+    return imp
+
+
+def monthly_landings(s: Session, bmu: str | None = None, species: str | None = None, include_flagged: bool = True) -> list[dict]:
+    q = select(MonthlyLanding)
+    if bmu:
+        q = q.where(MonthlyLanding.bmu == bmu)
+    if species:
+        q = q.where(MonthlyLanding.species_local == species)
+    rows = s.scalars(q.order_by(MonthlyLanding.year, MonthlyLanding.month, MonthlyLanding.id))
+    return [{"bmu": r.bmu, "year": r.year, "month": r.month, "period": f"{r.year}-{r.month:02d}", "species_local": r.species_local,
+             "county_category": r.county_category, "weight_kg": r.weight_kg, "price_kes_per_kg": r.price_kes_per_kg,
+             "value_kes": r.value_kes, "flags": r.flags or [], "source_file": r.source_file, "source_sheet": r.source_sheet}
+            for r in rows if include_flagged or not r.flags]
+
+
+def latest_import(s: Session) -> Import | None:
+    return s.scalars(select(Import).order_by(Import.id.desc()).limit(1)).first()
+
+
+# ---- Basket photos ---------------------------------------------------------
+def add_basket(s: Session, report: Report, landing_site: str | None, basket: dict) -> Basket:
+    b = Basket(report_id=report.id, bmu=report.bmu, landing_site=landing_site, gross_kg=basket["gross_kg"],
+               tare_kg=basket["tare_kg"], net_kg=basket["net_kg"], label=basket["label"],
+               estimated=basket.get("estimated") or {}, split=basket)
+    s.add(b)
+    s.flush()
+    audit(s, "basket", b.id, "estimated", {"report": report.id, "label": b.label, "net_kg": b.net_kg})
+    return b
+
+
+def add_calibration(s: Session, basket_id: int, sorted_kg: dict[str, float], by: str) -> BasketCalibration:
+    b = s.get(Basket, basket_id)
+    if not b:
+        raise LookupError("Basket not found")
+    if s.scalar(select(BasketCalibration).where(BasketCalibration.basket_id == basket_id)):
+        raise ApprovalError("This basket already has a calibration")
+    clean = {}
+    for name, kg in sorted_kg.items():
+        key = reference.normalise_species(name)
+        if not key:
+            raise ApprovalError(f"Unknown species: {name}")
+        if kg is None or float(kg) < 0:
+            raise ApprovalError(f"Weight for {name} must be 0 or more")
+        clean[key] = clean.get(key, 0.0) + float(kg)
+    total = sum(clean.values())
+    if total <= 0:
+        raise ApprovalError("Enter the sorted weight of at least one species")
+    c = BasketCalibration(basket_id=b.id, bmu=b.bmu, sorted_kg=clean, by=by)
+    s.add(c)
+    s.flush()
+    audit(s, "basket", b.id, "calibrated", {"by": by, "sorted_total_kg": round(total, 2), "weighed_net_kg": b.net_kg})
+    return c
+
+
+def calibrations(s: Session, bmu: str | None = None) -> list[dict]:
+    q = select(BasketCalibration, Basket).join(Basket, Basket.id == BasketCalibration.basket_id)
+    if bmu:
+        q = q.where(BasketCalibration.bmu == bmu)
+    return [{"basket_id": b.id, "bmu": c.bmu, "estimated": b.estimated, "sorted_kg": c.sorted_kg, "net_kg": b.net_kg,
+             "label": b.label, "by": c.by, "at": _aware(c.created_at).isoformat()} for c, b in s.execute(q.order_by(BasketCalibration.id))]
+
+
+def basket_corrections(s: Session, bmu: str) -> dict[str, dict]:
+    return correction_factors(calibrations(s, bmu))
+
+
+def likely_species(s: Session, bmu: str, month: int, top: int = 6) -> list[str]:
+    """Species with the most landed weight at this BMU in this calendar month, from the county returns (a hint for the model)."""
+    q = (select(MonthlyLanding.species_local, func.sum(MonthlyLanding.weight_kg))
+         .where(MonthlyLanding.bmu == bmu, MonthlyLanding.month == month, MonthlyLanding.weight_kg > 0)
+         .group_by(MonthlyLanding.species_local).order_by(func.sum(MonthlyLanding.weight_kg).desc()).limit(top))
+    return [sp for sp, _ in s.execute(q)]
+
+
+def list_baskets(s: Session, bmu: str | None = None, limit: int = 50) -> list[dict]:
+    q = select(Basket)
+    if bmu:
+        q = q.where(Basket.bmu == bmu)
+    done = set(s.scalars(select(BasketCalibration.basket_id)))
+    return [{"basket_id": b.id, "report_id": b.report_id, "bmu": b.bmu, "landing_site": b.landing_site, "net_kg": b.net_kg,
+             "label": b.label, "estimated": b.estimated, "calibrated": b.id in done, "created_at": _aware(b.created_at).isoformat()}
+            for b in s.scalars(q.order_by(Basket.id.desc()).limit(limit))]

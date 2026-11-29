@@ -1,0 +1,25 @@
+{
+  "source": "Kenya Fisheries Service CAS form (Small Scale Fisheries Catch & Effort Data Sheet, Coast and Marine Region)",
+  "vessel_types": [
+    {"code": "NG", "name": "Ngalawa"},
+    {"code": "MT", "name": "Mtumbwi"},
+    {"code": "MS", "name": "Mashua"},
+    {"code": "HR", "name": "Hori"},
+    {"code": "DA", "name": "Dau"},
+    {"code": "OT", "name": "Other"}
+  ],
+  "propulsion": [
+    {"code": "P", "name": "Paddle"},
+    {"code": "S", "name": "Sail"},
+    {"code": "OB", "name": "Outboard engine"},
+    {"code": "IB", "name": "Inboard engine"}
+  ],
+  "size_classes": {
+    "gillnet_mesh_inches": {"small": "<= 4", "large": "> 4"},
+    "longline_hook_size": {"small": "> 7", "large": "<= 7"}
+  },
+  "measurement": {
+    "length": "Total length for finfish, mantle length for octopus, carapace length for prawns and lobster, carapace width for crabs",
+    "craft_length": "Tip to tip in metres"
+  }
+}

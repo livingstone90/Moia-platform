@@ -22,13 +22,13 @@ def create_record(body: FormRecord, s: Session = Depends(get_session)):
     """Runs the same validation as AI drafts. If anything is flagged and `confirm` is false,
     nothing is saved and the flags are returned so the collector can check them."""
     check_bmu(body.bmu)
-    if reference.bmu_for_site(body.landing_site) is None:
+    if reference.bmu_for_site(body.landing_site, prefer=body.bmu) is None:
         raise HTTPException(422, "Unknown landing site")
     checked = validate(DraftRecord(**body.model_dump(include={"landing_site", "vessel", "crew", "gear", "species_local",
                                                               "weight_kg", "price_kes_per_kg"})))
     if checked.flags and not body.confirm:
         return {"saved": False, "flags": checked.flags}
-    rec = repo.add_form_record(s, checked.draft.model_dump() | {"landed_at": body.landed_at}, body.collector)
+    rec = repo.add_form_record(s, checked.draft.model_dump() | {"landed_at": body.landed_at}, body.collector, body.bmu)
     return {"saved": True, "record_id": rec.id, "flags": checked.flags}
 
 

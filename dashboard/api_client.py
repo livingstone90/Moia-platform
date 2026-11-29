@@ -51,6 +51,11 @@ def post_file(path: str, field: str, filename: str, data: bytes, mime: str, form
         return _check(c.post(path, data=form, files={field: (filename, data, mime)})).json()
 
 
+def post_files(path: str, field: str, files: list[tuple[str, bytes, str]], form: dict, timeout: float = 300):
+    with _client(timeout) as c:
+        return _check(c.post(path, data=form, files=[(field, f) for f in files])).json()
+
+
 def post_form(path: str, form: dict):
     with _client() as c:
         return _check(c.post(path, data=form)).json()
