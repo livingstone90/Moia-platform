@@ -1,7 +1,15 @@
-# Dependencies for the Streamlit dashboard (used by Streamlit Community Cloud).
-# The dashboard is a thin HTTP client of the FastAPI backend, so it does not need
-# the `ledger` package itself. For the full backend, install with `pip install -e .[dashboard]`.
+# Dependencies for Streamlit Community Cloud.
+# With LEDGER_API_URL unset, the dashboard runs the FastAPI backend in-process,
+# so it needs the backend's packages as well as Streamlit. Keep in sync with pyproject.toml.
 streamlit>=1.50
 plotly>=5.24
-pandas>=2.0
+fastapi>=0.115
+python-multipart>=0.0.9
+pydantic>=2.6
+sqlalchemy>=2.0
 httpx>=0.27
+pandas>=2.0
+numpy>=1.26
+pillow>=10
+pytesseract>=0.3.10
+openpyxl>=3.1
