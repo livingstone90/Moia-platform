@@ -19,9 +19,18 @@ def _env(name: str, default: str | None = None) -> str | None:
     return v if v not in (None, "") else default
 
 
+def _database_url() -> str:
+    """DATABASE_URL, with plain postgres:// URLs (as Neon, Supabase etc. hand them out) mapped to the psycopg 3 driver."""
+    url = _env("DATABASE_URL", f"sqlite:///{REPO_ROOT / 'ledger.db'}")
+    for prefix in ("postgres://", "postgresql://"):
+        if url.startswith(prefix):
+            return "postgresql+psycopg://" + url[len(prefix):]
+    return url
+
+
 @dataclass(frozen=True)
 class Settings:
-    database_url: str = field(default_factory=lambda: _env("DATABASE_URL", f"sqlite:///{REPO_ROOT / 'ledger.db'}"))
+    database_url: str = field(default_factory=_database_url)
     media_dir: str = field(default_factory=lambda: _env("LEDGER_MEDIA_DIR", str(REPO_ROOT / "media")))
     seed_synthetic: bool = field(default_factory=lambda: _env("LEDGER_SEED_SYNTHETIC", "1") == "1")
 
